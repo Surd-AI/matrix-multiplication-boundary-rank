@@ -1,0 +1,24 @@
+{
+  "description": "One seeded pair of 433-by-433 input matrices per prime. The independent product's output hash covers all entries in little-endian signed int64 row-major order.",
+  "upstream": "https://github.com/AntoineTilloy/explicit-matmul-schemes",
+  "upstream_commit": "906edce8c315a30ca1890fd240280b1b12fe9507",
+  "upstream_lita_generator": "https://github.com/khoruzhii/lita/tree/472a79fbc8248423a97bebb3aacbc89e769b9b3e",
+  "catalogue_sha256": {
+    "432": "2f3eb042a5ef5c90bf7d189986c47274666060449ebca0d4ce1aeb04c09161c9",
+    "433": "ee1413d1fa44984a9cd6f9880919c93df28acc6c4210c948b22695dd87ec42f5"
+  },
+  "object_sha256_uncompressed": {
+    "recipe": "f9d5ca9b5d16456b0bddf4c6c9cacae923356a4c68de5c510bccfa854d4a4edd",
+    "leaf18": "c5b1c8161ac3d3c79c5c3492f325f2a1daab464635e2cf2c0e97017e69e2d2f9",
+    "leaf24": "f019ca869fadaedb93f5282ee50eb3f3b0246e658681571374a6cb215c746d84"
+  },
+  "leaf_ranks": [3031, 6488],
+  "core_terms": 19665128,
+  "shell_terms": 560737,
+  "total_terms": 20225865,
+  "pinned_catalogue_433_bound": 20226296,
+  "trials": [
+    {"prime": 1009, "pcg64_seed": 620261129, "outputs": 187489, "output_sha256": "29d1cc6bd0b62c29a0fe4aeae3e4909ef3c22c227bec9d54f52ebdbbe8744945"},
+    {"prime": 10007, "pcg64_seed": 433620261, "outputs": 187489, "output_sha256": "c82bbd9051828843656b545fce8b9ac03e5fc802b6a70f23703a5917ee23cc15"}
+  ]
+}

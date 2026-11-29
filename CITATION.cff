@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript below when using the proof, constructions, or verification software."
+type: software
+title: "Exact Rank of the One-Layer Boundary of Matrix Multiplication"
+authors:
+  - name: Surd AI
+preferred-citation:
+  type: unpublished
+  title: "Exact Rank of the One-Layer Boundary of Matrix Multiplication"
+  authors:
+    - name: Surd AI
+  year: 2026

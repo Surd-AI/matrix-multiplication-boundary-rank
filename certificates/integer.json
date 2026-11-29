@@ -1,0 +1,1275 @@
+{
+  "seed": 620260,
+  "full_shells": 136,
+  "hollow_squares": 10,
+  "deleted_first_term_mismatches": 136,
+  "sampled_flattening_minors": 1632,
+  "cases": [
+    {
+      "shape": [
+        1,
+        1,
+        1
+      ],
+      "rank": 6,
+      "boundary_monomials": 7
+    },
+    {
+      "shape": [
+        1,
+        1,
+        2
+      ],
+      "rank": 9,
+      "boundary_monomials": 10
+    },
+    {
+      "shape": [
+        1,
+        1,
+        3
+      ],
+      "rank": 12,
+      "boundary_monomials": 13
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4
+      ],
+      "rank": 15,
+      "boundary_monomials": 16
+    },
+    {
+      "shape": [
+        1,
+        1,
+        5
+      ],
+      "rank": 18,
+      "boundary_monomials": 19
+    },
+    {
+      "shape": [
+        1,
+        2,
+        1
+      ],
+      "rank": 9,
+      "boundary_monomials": 10
+    },
+    {
+      "shape": [
+        1,
+        2,
+        2
+      ],
+      "rank": 13,
+      "boundary_monomials": 14
+    },
+    {
+      "shape": [
+        1,
+        2,
+        3
+      ],
+      "rank": 17,
+      "boundary_monomials": 18
+    },
+    {
+      "shape": [
+        1,
+        2,
+        4
+      ],
+      "rank": 21,
+      "boundary_monomials": 22
+    },
+    {
+      "shape": [
+        1,
+        2,
+        5
+      ],
+      "rank": 25,
+      "boundary_monomials": 26
+    },
+    {
+      "shape": [
+        1,
+        2,
+        13
+      ],
+      "rank": 57,
+      "boundary_monomials": 58
+    },
+    {
+      "shape": [
+        1,
+        3,
+        1
+      ],
+      "rank": 12,
+      "boundary_monomials": 13
+    },
+    {
+      "shape": [
+        1,
+        3,
+        2
+      ],
+      "rank": 17,
+      "boundary_monomials": 18
+    },
+    {
+      "shape": [
+        1,
+        3,
+        3
+      ],
+      "rank": 22,
+      "boundary_monomials": 23
+    },
+    {
+      "shape": [
+        1,
+        3,
+        4
+      ],
+      "rank": 27,
+      "boundary_monomials": 28
+    },
+    {
+      "shape": [
+        1,
+        3,
+        5
+      ],
+      "rank": 32,
+      "boundary_monomials": 33
+    },
+    {
+      "shape": [
+        1,
+        4,
+        1
+      ],
+      "rank": 15,
+      "boundary_monomials": 16
+    },
+    {
+      "shape": [
+        1,
+        4,
+        2
+      ],
+      "rank": 21,
+      "boundary_monomials": 22
+    },
+    {
+      "shape": [
+        1,
+        4,
+        3
+      ],
+      "rank": 27,
+      "boundary_monomials": 28
+    },
+    {
+      "shape": [
+        1,
+        4,
+        4
+      ],
+      "rank": 33,
+      "boundary_monomials": 34
+    },
+    {
+      "shape": [
+        1,
+        4,
+        5
+      ],
+      "rank": 39,
+      "boundary_monomials": 40
+    },
+    {
+      "shape": [
+        1,
+        5,
+        1
+      ],
+      "rank": 18,
+      "boundary_monomials": 19
+    },
+    {
+      "shape": [
+        1,
+        5,
+        2
+      ],
+      "rank": 25,
+      "boundary_monomials": 26
+    },
+    {
+      "shape": [
+        1,
+        5,
+        3
+      ],
+      "rank": 32,
+      "boundary_monomials": 33
+    },
+    {
+      "shape": [
+        1,
+        5,
+        4
+      ],
+      "rank": 39,
+      "boundary_monomials": 40
+    },
+    {
+      "shape": [
+        1,
+        5,
+        5
+      ],
+      "rank": 46,
+      "boundary_monomials": 47
+    },
+    {
+      "shape": [
+        2,
+        1,
+        1
+      ],
+      "rank": 9,
+      "boundary_monomials": 10
+    },
+    {
+      "shape": [
+        2,
+        1,
+        2
+      ],
+      "rank": 13,
+      "boundary_monomials": 14
+    },
+    {
+      "shape": [
+        2,
+        1,
+        3
+      ],
+      "rank": 17,
+      "boundary_monomials": 18
+    },
+    {
+      "shape": [
+        2,
+        1,
+        4
+      ],
+      "rank": 21,
+      "boundary_monomials": 22
+    },
+    {
+      "shape": [
+        2,
+        1,
+        5
+      ],
+      "rank": 25,
+      "boundary_monomials": 26
+    },
+    {
+      "shape": [
+        2,
+        2,
+        1
+      ],
+      "rank": 13,
+      "boundary_monomials": 14
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "rank": 17,
+      "boundary_monomials": 19
+    },
+    {
+      "shape": [
+        2,
+        2,
+        3
+      ],
+      "rank": 22,
+      "boundary_monomials": 24
+    },
+    {
+      "shape": [
+        2,
+        2,
+        4
+      ],
+      "rank": 27,
+      "boundary_monomials": 29
+    },
+    {
+      "shape": [
+        2,
+        2,
+        5
+      ],
+      "rank": 32,
+      "boundary_monomials": 34
+    },
+    {
+      "shape": [
+        2,
+        3,
+        1
+      ],
+      "rank": 17,
+      "boundary_monomials": 18
+    },
+    {
+      "shape": [
+        2,
+        3,
+        2
+      ],
+      "rank": 22,
+      "boundary_monomials": 24
+    },
+    {
+      "shape": [
+        2,
+        3,
+        3
+      ],
+      "rank": 28,
+      "boundary_monomials": 30
+    },
+    {
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "rank": 34,
+      "boundary_monomials": 36
+    },
+    {
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "rank": 40,
+      "boundary_monomials": 42
+    },
+    {
+      "shape": [
+        2,
+        4,
+        1
+      ],
+      "rank": 21,
+      "boundary_monomials": 22
+    },
+    {
+      "shape": [
+        2,
+        4,
+        2
+      ],
+      "rank": 27,
+      "boundary_monomials": 29
+    },
+    {
+      "shape": [
+        2,
+        4,
+        3
+      ],
+      "rank": 34,
+      "boundary_monomials": 36
+    },
+    {
+      "shape": [
+        2,
+        4,
+        4
+      ],
+      "rank": 41,
+      "boundary_monomials": 43
+    },
+    {
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "rank": 48,
+      "boundary_monomials": 50
+    },
+    {
+      "shape": [
+        2,
+        5,
+        1
+      ],
+      "rank": 25,
+      "boundary_monomials": 26
+    },
+    {
+      "shape": [
+        2,
+        5,
+        2
+      ],
+      "rank": 32,
+      "boundary_monomials": 34
+    },
+    {
+      "shape": [
+        2,
+        5,
+        3
+      ],
+      "rank": 40,
+      "boundary_monomials": 42
+    },
+    {
+      "shape": [
+        2,
+        5,
+        4
+      ],
+      "rank": 48,
+      "boundary_monomials": 50
+    },
+    {
+      "shape": [
+        2,
+        5,
+        5
+      ],
+      "rank": 56,
+      "boundary_monomials": 58
+    },
+    {
+      "shape": [
+        2,
+        6,
+        9
+      ],
+      "rank": 100,
+      "boundary_monomials": 102
+    },
+    {
+      "shape": [
+        2,
+        13,
+        1
+      ],
+      "rank": 57,
+      "boundary_monomials": 58
+    },
+    {
+      "shape": [
+        3,
+        1,
+        1
+      ],
+      "rank": 12,
+      "boundary_monomials": 13
+    },
+    {
+      "shape": [
+        3,
+        1,
+        2
+      ],
+      "rank": 17,
+      "boundary_monomials": 18
+    },
+    {
+      "shape": [
+        3,
+        1,
+        3
+      ],
+      "rank": 22,
+      "boundary_monomials": 23
+    },
+    {
+      "shape": [
+        3,
+        1,
+        4
+      ],
+      "rank": 27,
+      "boundary_monomials": 28
+    },
+    {
+      "shape": [
+        3,
+        1,
+        5
+      ],
+      "rank": 32,
+      "boundary_monomials": 33
+    },
+    {
+      "shape": [
+        3,
+        2,
+        1
+      ],
+      "rank": 17,
+      "boundary_monomials": 18
+    },
+    {
+      "shape": [
+        3,
+        2,
+        2
+      ],
+      "rank": 22,
+      "boundary_monomials": 24
+    },
+    {
+      "shape": [
+        3,
+        2,
+        3
+      ],
+      "rank": 28,
+      "boundary_monomials": 30
+    },
+    {
+      "shape": [
+        3,
+        2,
+        4
+      ],
+      "rank": 34,
+      "boundary_monomials": 36
+    },
+    {
+      "shape": [
+        3,
+        2,
+        5
+      ],
+      "rank": 40,
+      "boundary_monomials": 42
+    },
+    {
+      "shape": [
+        3,
+        3,
+        1
+      ],
+      "rank": 22,
+      "boundary_monomials": 23
+    },
+    {
+      "shape": [
+        3,
+        3,
+        2
+      ],
+      "rank": 28,
+      "boundary_monomials": 30
+    },
+    {
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "rank": 34,
+      "boundary_monomials": 37
+    },
+    {
+      "shape": [
+        3,
+        3,
+        4
+      ],
+      "rank": 41,
+      "boundary_monomials": 44
+    },
+    {
+      "shape": [
+        3,
+        3,
+        5
+      ],
+      "rank": 48,
+      "boundary_monomials": 51
+    },
+    {
+      "shape": [
+        3,
+        4,
+        1
+      ],
+      "rank": 27,
+      "boundary_monomials": 28
+    },
+    {
+      "shape": [
+        3,
+        4,
+        2
+      ],
+      "rank": 34,
+      "boundary_monomials": 36
+    },
+    {
+      "shape": [
+        3,
+        4,
+        3
+      ],
+      "rank": 41,
+      "boundary_monomials": 44
+    },
+    {
+      "shape": [
+        3,
+        4,
+        4
+      ],
+      "rank": 49,
+      "boundary_monomials": 52
+    },
+    {
+      "shape": [
+        3,
+        4,
+        5
+      ],
+      "rank": 57,
+      "boundary_monomials": 60
+    },
+    {
+      "shape": [
+        3,
+        5,
+        1
+      ],
+      "rank": 32,
+      "boundary_monomials": 33
+    },
+    {
+      "shape": [
+        3,
+        5,
+        2
+      ],
+      "rank": 40,
+      "boundary_monomials": 42
+    },
+    {
+      "shape": [
+        3,
+        5,
+        3
+      ],
+      "rank": 48,
+      "boundary_monomials": 51
+    },
+    {
+      "shape": [
+        3,
+        5,
+        4
+      ],
+      "rank": 57,
+      "boundary_monomials": 60
+    },
+    {
+      "shape": [
+        3,
+        5,
+        5
+      ],
+      "rank": 66,
+      "boundary_monomials": 69
+    },
+    {
+      "shape": [
+        4,
+        1,
+        1
+      ],
+      "rank": 15,
+      "boundary_monomials": 16
+    },
+    {
+      "shape": [
+        4,
+        1,
+        2
+      ],
+      "rank": 21,
+      "boundary_monomials": 22
+    },
+    {
+      "shape": [
+        4,
+        1,
+        3
+      ],
+      "rank": 27,
+      "boundary_monomials": 28
+    },
+    {
+      "shape": [
+        4,
+        1,
+        4
+      ],
+      "rank": 33,
+      "boundary_monomials": 34
+    },
+    {
+      "shape": [
+        4,
+        1,
+        5
+      ],
+      "rank": 39,
+      "boundary_monomials": 40
+    },
+    {
+      "shape": [
+        4,
+        2,
+        1
+      ],
+      "rank": 21,
+      "boundary_monomials": 22
+    },
+    {
+      "shape": [
+        4,
+        2,
+        2
+      ],
+      "rank": 27,
+      "boundary_monomials": 29
+    },
+    {
+      "shape": [
+        4,
+        2,
+        3
+      ],
+      "rank": 34,
+      "boundary_monomials": 36
+    },
+    {
+      "shape": [
+        4,
+        2,
+        4
+      ],
+      "rank": 41,
+      "boundary_monomials": 43
+    },
+    {
+      "shape": [
+        4,
+        2,
+        5
+      ],
+      "rank": 48,
+      "boundary_monomials": 50
+    },
+    {
+      "shape": [
+        4,
+        3,
+        1
+      ],
+      "rank": 27,
+      "boundary_monomials": 28
+    },
+    {
+      "shape": [
+        4,
+        3,
+        2
+      ],
+      "rank": 34,
+      "boundary_monomials": 36
+    },
+    {
+      "shape": [
+        4,
+        3,
+        3
+      ],
+      "rank": 41,
+      "boundary_monomials": 44
+    },
+    {
+      "shape": [
+        4,
+        3,
+        4
+      ],
+      "rank": 49,
+      "boundary_monomials": 52
+    },
+    {
+      "shape": [
+        4,
+        3,
+        5
+      ],
+      "rank": 57,
+      "boundary_monomials": 60
+    },
+    {
+      "shape": [
+        4,
+        4,
+        1
+      ],
+      "rank": 33,
+      "boundary_monomials": 34
+    },
+    {
+      "shape": [
+        4,
+        4,
+        2
+      ],
+      "rank": 41,
+      "boundary_monomials": 43
+    },
+    {
+      "shape": [
+        4,
+        4,
+        3
+      ],
+      "rank": 49,
+      "boundary_monomials": 52
+    },
+    {
+      "shape": [
+        4,
+        4,
+        4
+      ],
+      "rank": 57,
+      "boundary_monomials": 61
+    },
+    {
+      "shape": [
+        4,
+        4,
+        5
+      ],
+      "rank": 66,
+      "boundary_monomials": 70
+    },
+    {
+      "shape": [
+        4,
+        5,
+        1
+      ],
+      "rank": 39,
+      "boundary_monomials": 40
+    },
+    {
+      "shape": [
+        4,
+        5,
+        2
+      ],
+      "rank": 48,
+      "boundary_monomials": 50
+    },
+    {
+      "shape": [
+        4,
+        5,
+        3
+      ],
+      "rank": 57,
+      "boundary_monomials": 60
+    },
+    {
+      "shape": [
+        4,
+        5,
+        4
+      ],
+      "rank": 66,
+      "boundary_monomials": 70
+    },
+    {
+      "shape": [
+        4,
+        5,
+        5
+      ],
+      "rank": 76,
+      "boundary_monomials": 80
+    },
+    {
+      "shape": [
+        5,
+        1,
+        1
+      ],
+      "rank": 18,
+      "boundary_monomials": 19
+    },
+    {
+      "shape": [
+        5,
+        1,
+        2
+      ],
+      "rank": 25,
+      "boundary_monomials": 26
+    },
+    {
+      "shape": [
+        5,
+        1,
+        3
+      ],
+      "rank": 32,
+      "boundary_monomials": 33
+    },
+    {
+      "shape": [
+        5,
+        1,
+        4
+      ],
+      "rank": 39,
+      "boundary_monomials": 40
+    },
+    {
+      "shape": [
+        5,
+        1,
+        5
+      ],
+      "rank": 46,
+      "boundary_monomials": 47
+    },
+    {
+      "shape": [
+        5,
+        2,
+        1
+      ],
+      "rank": 25,
+      "boundary_monomials": 26
+    },
+    {
+      "shape": [
+        5,
+        2,
+        2
+      ],
+      "rank": 32,
+      "boundary_monomials": 34
+    },
+    {
+      "shape": [
+        5,
+        2,
+        3
+      ],
+      "rank": 40,
+      "boundary_monomials": 42
+    },
+    {
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "rank": 48,
+      "boundary_monomials": 50
+    },
+    {
+      "shape": [
+        5,
+        2,
+        5
+      ],
+      "rank": 56,
+      "boundary_monomials": 58
+    },
+    {
+      "shape": [
+        5,
+        3,
+        1
+      ],
+      "rank": 32,
+      "boundary_monomials": 33
+    },
+    {
+      "shape": [
+        5,
+        3,
+        2
+      ],
+      "rank": 40,
+      "boundary_monomials": 42
+    },
+    {
+      "shape": [
+        5,
+        3,
+        3
+      ],
+      "rank": 48,
+      "boundary_monomials": 51
+    },
+    {
+      "shape": [
+        5,
+        3,
+        4
+      ],
+      "rank": 57,
+      "boundary_monomials": 60
+    },
+    {
+      "shape": [
+        5,
+        3,
+        5
+      ],
+      "rank": 66,
+      "boundary_monomials": 69
+    },
+    {
+      "shape": [
+        5,
+        4,
+        1
+      ],
+      "rank": 39,
+      "boundary_monomials": 40
+    },
+    {
+      "shape": [
+        5,
+        4,
+        2
+      ],
+      "rank": 48,
+      "boundary_monomials": 50
+    },
+    {
+      "shape": [
+        5,
+        4,
+        3
+      ],
+      "rank": 57,
+      "boundary_monomials": 60
+    },
+    {
+      "shape": [
+        5,
+        4,
+        4
+      ],
+      "rank": 66,
+      "boundary_monomials": 70
+    },
+    {
+      "shape": [
+        5,
+        4,
+        5
+      ],
+      "rank": 76,
+      "boundary_monomials": 80
+    },
+    {
+      "shape": [
+        5,
+        5,
+        1
+      ],
+      "rank": 46,
+      "boundary_monomials": 47
+    },
+    {
+      "shape": [
+        5,
+        5,
+        2
+      ],
+      "rank": 56,
+      "boundary_monomials": 58
+    },
+    {
+      "shape": [
+        5,
+        5,
+        3
+      ],
+      "rank": 66,
+      "boundary_monomials": 69
+    },
+    {
+      "shape": [
+        5,
+        5,
+        4
+      ],
+      "rank": 76,
+      "boundary_monomials": 80
+    },
+    {
+      "shape": [
+        5,
+        5,
+        5
+      ],
+      "rank": 86,
+      "boundary_monomials": 91
+    },
+    {
+      "shape": [
+        6,
+        6,
+        6
+      ],
+      "rank": 121,
+      "boundary_monomials": 127
+    },
+    {
+      "shape": [
+        6,
+        9,
+        2
+      ],
+      "rank": 100,
+      "boundary_monomials": 102
+    },
+    {
+      "shape": [
+        7,
+        7,
+        7
+      ],
+      "rank": 162,
+      "boundary_monomials": 169
+    },
+    {
+      "shape": [
+        8,
+        8,
+        8
+      ],
+      "rank": 209,
+      "boundary_monomials": 217
+    },
+    {
+      "shape": [
+        9,
+        2,
+        6
+      ],
+      "rank": 100,
+      "boundary_monomials": 102
+    },
+    {
+      "shape": [
+        9,
+        9,
+        9
+      ],
+      "rank": 262,
+      "boundary_monomials": 271
+    },
+    {
+      "shape": [
+        10,
+        10,
+        10
+      ],
+      "rank": 321,
+      "boundary_monomials": 331
+    },
+    {
+      "shape": [
+        13,
+        1,
+        2
+      ],
+      "rank": 57,
+      "boundary_monomials": 58
+    }
+  ],
+  "hollow_square": [
+    {
+      "n": 1,
+      "rank": 6
+    },
+    {
+      "n": 2,
+      "rank": 18
+    },
+    {
+      "n": 3,
+      "rank": 35
+    },
+    {
+      "n": 4,
+      "rank": 58
+    },
+    {
+      "n": 5,
+      "rank": 87
+    },
+    {
+      "n": 6,
+      "rank": 122
+    },
+    {
+      "n": 7,
+      "rank": 163
+    },
+    {
+      "n": 8,
+      "rank": 210
+    },
+    {
+      "n": 9,
+      "rank": 263
+    },
+    {
+      "n": 10,
+      "rank": 322
+    }
+  ]
+}

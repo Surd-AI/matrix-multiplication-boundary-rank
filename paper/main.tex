@@ -1,0 +1,711 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,mathtools}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!50!black]{hyperref}
+\hypersetup{pdftitle={Exact Rank of the One-Layer Boundary of Matrix Multiplication},pdfauthor={Surd AI}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}\newtheorem{example}[theorem]{Example}
+\newcommand{\F}{\mathbb F}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\R}{\mathsf R}
+\newcommand{\U}{\mathcal U}
+\newcommand{\M}{\mathsf M}
+\newcommand{\Sh}{\mathsf S}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\one}{\mathbf{1}}
+\title{Exact Rank of the One-Layer Boundary\\of Matrix Multiplication}
+\author{Surd AI}
+\date{November 29, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Consider the part of a $3\times3$ matrix product left after subtracting
+the embedded product of its leading $2\times2$ blocks. Its 19 coordinate
+monomials can be evaluated in 17 products of linear forms. This is the
+minimum for a bilinear algorithm over every field. Deleting the single
+contribution $A_{33}B_{33}$ to the
+bottom-right output raises the optimum to 18. Adjoining one index to
+each of the three index sets of an
+$a\times b$ by $b\times c$ product gives a boundary of exact tensor rank
+$ab+bc+ca+\max(a+b,b+c,c+a)+1$. Deleting the corner increases the rank
+by one precisely when $\min(a,b,c)\ge2$. More generally, if the three
+edge pairings have matrix weights, deleting the corner changes the rank
+by $-1$, $0$, or $+1$ according as the least of their ranks is zero, one,
+or at least two. An alternating sum along a path gives the ordinary
+decomposition over the integers. Eliminating the old matrix blocks and
+analyzing three slices of the remainder give matching lower bounds.
+\end{abstract}
+
+\section{Introduction}
+Recursive matrix multiplication algorithms can handle an odd dimension
+by peeling off a row or a column \cite{higham,peeling}. Take old blocks
+$X$ of size $a\times b$ and $Y$ of size $b\times c$, and enlarge all three
+index sets by one. The four remaining updates are
+\[
+ \begin{pmatrix}X&x\\u&\alpha\end{pmatrix}
+ \begin{pmatrix}Y&y\\z&\beta\end{pmatrix}
+ -\begin{pmatrix}XY&0\\0&0\end{pmatrix}
+ =\begin{pmatrix}xz&Xy+x\beta\\uY+\alpha z&uy+\alpha\beta\end{pmatrix}.
+\]
+We evaluate this residual map separately from $XY$. Denote it by
+$\Sh_\lambda$ when the last output is $uy+\lambda\alpha\beta$ and the
+other three updates are as displayed. Its tensor rank $\R_F(\Sh_\lambda)$
+over a field $F$ is the minimum number of products of a linear form in
+the first input with a linear form in the second that compute all four
+updates together.
+
+\begin{theorem}[The ordinary boundary]\label{t:ordinary}
+Let $a,b,c\ge1$ and $d=1+\max(a+b,b+c,c+a)$. For every field $F$,
+\[
+ \R_F(\Sh_\lambda)=ab+bc+ca+d+
+ \one_{\{\lambda=0,\ \min(a,b,c)\ge2\}} .
+\]
+For $\lambda=1$ there is a decomposition over the integers with the
+displayed number of terms.
+\end{theorem}
+
+For the $2\times2$ core, eliminating the three old blocks costs twelve
+products. Five more suffice with the corner. After deletion, a five-term
+completion would have to fit three disjoint supports of size at least two
+into five positions. This explains the jump from $12+5$ to $12+6$.
+Appendix~\ref{a:example} gives the explicit construction.
+
+\paragraph{Relation to earlier work.}
+Sch\"onhage studied reductions from total matrix multiplication to powers
+of partial products \cite{schonhage}. Vrana allows the summands of the
+individual output inner products to be selected and weighted
+\cite{vrana}. The support of the ordinary boundary fits that setting:
+the coefficient of $A_{ij}B_{jk}C_{ki}$ is the indicator that at least
+one of $i,j,k$ is new. Our question concerns the finite, exact rank for
+this particular support. Matrix-valued edge weights below also couple
+different old indices. The elimination in Section~\ref{s:elim} uses
+the substitution method for tensor rank \cite{landsberg}. Derksen
+studies the relation between rank and completion \cite{derksen}.
+The rank gap
+under specialization is related to the classical distinction between
+rank and border rank \cite{bini}. The one-index core is already connected
+to the classical two-by-two product \cite{strassen,winograd}. Our
+contribution here is the explicit classification, including the corner
+and singular cases, together with matching decompositions and lower
+bounds. We use no assumption about the exponent of matrix multiplication.
+
+\section{Coordinates on the boundary}\label{s:coords}
+We write the matrix multiplication tensor in the trilinear convention
+\[
+ \M_{a,b,c}=\sum_{i=1}^a\sum_{j=1}^b\sum_{k=1}^c A_{ij}B_{jk}C_{ki}.
+\]
+The $C$ variables test the entries of the output. In a simple tensor
+$L(A)M(B)N(C)$, the first two forms are multiplied and $N$ specifies
+the output update. Write $*$ for the new index on each wire. The corner
+in this notation is $A_{**}B_{**}C_{**}$.
+Let $\alpha,\beta,\gamma$ denote $A_{**},B_{**},C_{**}$.
+The following table gives the six edge spaces. A symbol such as $A_+$
+denotes the span of all its displayed coordinate vectors.
+\begin{center}
+\begin{tabular}{lcccc}\toprule
+Factor & Old block & Plus coordinates & Minus coordinates & Corner\\ \midrule
+$A$ & $A_{ij}$ & $A_+^i=A_{i*}$ & $A_-^j=A_{*j}$ & $\alpha$\\
+$B$ & $B_{jk}$ & $B_+^j=B_{j*}$ & $B_-^k=B_{*k}$ & $\beta$\\
+$C$ & $C_{ki}$ & $C_+^k=C_{k*}$ & $C_-^i=C_{*i}$ & $\gamma$\\ \bottomrule
+\end{tabular}
+\end{center}
+Write $A_s=A_+\oplus A_-\oplus F\alpha$, with $B_s,C_s$ defined
+cyclically. Exactly one new index gives the three faces
+\begin{equation}\label{e:faces}
+ H=\sum_{ij} A_{ij} B_+^j C_-^i
+ +\sum_{jk} A_-^j B_{jk} C_+^k
+ +\sum_{ki} A_+^i B_-^k C_{ki}.
+\end{equation}
+Exactly two new indices, together with the corner, give the small tensor
+\begin{equation}\label{e:k}
+ K_\lambda=\sum_i A_+^i\beta C_-^i
+ +\sum_j A_-^j B_+^j\gamma
+ +\sum_k \alpha B_-^k C_+^k+\lambda\alpha\beta\gamma .
+\end{equation}
+Thus $\Sh_\lambda=H+K_\lambda$. Products in these displays place one
+factor in each of three distinct spaces. We always retain the factor
+order $A,B,C$.
+
+\section{Eliminating the three old blocks}\label{s:elim}
+The terms in \eqref{e:faces} permit small linear forms to be absorbed
+into their old variables. All the freedom obtained this way is the
+following linear subspace of $A_s\otimes B_s\otimes C_s$:
+\begin{equation}\label{e:free}
+ \U=(A_s\otimes B_+\otimes C_-)
+ +(A_-\otimes B_s\otimes C_+)
+ +(A_+\otimes B_-\otimes C_s).
+\end{equation}
+The word completion will mean $K+U$ for $U\in\U$.
+
+\begin{lemma}[Exact cost of the old blocks]\label{l:elim}
+For every $K\in A_s\otimes B_s\otimes C_s$,
+\[
+ \R_F(H+K)=ab+bc+ca+\min_{U\in\U}\R_F(K+U).
+\]
+\end{lemma}
+\begin{proof}
+Take a decomposition with $t$ terms. The $A$ factors of the terms,
+projected to the old $A$ block, span its $ab$ dimensions. Otherwise a
+nonzero linear functional supported there annihilates every term.
+Contracting the displayed tensor by this functional produces a nonzero
+linear combination of distinct matrix units $B_+^j C_-^i$, a
+contradiction. Choose $ab$ terms whose old projections form a basis.
+The span of their full $A$ factors is the graph of a linear map from
+the old block to $A_s$. Quotient by this graph, identifying the quotient
+with $A_s$ by its restriction to $A_s$. The chosen terms are killed and
+every $A_{ij}$ is replaced by a small linear form. Each extra contribution
+belongs to the first face in \eqref{e:free}.
+
+The old $B$ and $C$ slices are unchanged by this operation: in every
+term containing such a variable the $A$ factor was already small.
+Applying the same argument on $B$ and then $C$ kills at least $bc+ca$
+further terms. The surviving tensor is a completion. This proves the
+lower bound even if further terms vanished along the way.
+
+Conversely, express $U$ as a sum of three faces. In the first face
+write the coefficient of $B_+^j C_-^i$ as $L_{ij}\in A_s$. Add the
+$ab$ terms $(A_{ij}-L_{ij})B_+^j C_-^i$ to a decomposition of $K+U$.
+Make the two cyclic additions using the chosen expression for the other
+faces. The result is $H+K$ and the number added is exactly $ab+bc+ca$.
+\end{proof}
+
+\begin{lemma}[Protected columns]\label{l:minor}
+If $\lambda\ne0$, every completion of $K_\lambda$ has rank at least
+$1+\max(a+b,b+c,c+a)$. If $\lambda=0$ and $c\ge1$, every completion
+has $A$-flattening rank $a+b+1$, with cyclic counterparts.
+\end{lemma}
+\begin{proof}
+Flatten along $A$. In columns $\beta C_-^i$, $B_+^j\gamma$,
+$\beta\gamma$ the rows $A_+^i,A_-^j,\alpha$ give
+$\operatorname{diag}(I_a,I_b,\lambda)$. None of the free faces affects
+these columns. When $\lambda=0$, a row relation must therefore be
+supported on $\alpha$. The $\alpha$ slice contains an unaffected identity
+block on $B_-\otimes C_+$ of size $c$, ruling out this last relation.
+Cyclic relabeling gives all three flattenings.
+\end{proof}
+
+\section{An integral decomposition from an alternating path}\label{s:path}
+We construct the minimizing completion for a nonzero corner. First take
+$a=b=c=m$ and index the coordinates on each wire by $i=0,\ldots,m-1$.
+Use nodes $\ell=0,\ldots,2m$ of a path, equipped with scalar weights
+$w_\ell=(-1)^\ell$. Define two families of functions on its nodes by
+\[
+ P_i(\ell)=\one_{\{\ell\in\{2i,2i+1\}\}},\qquad
+ Q_i(\ell)=-\one_{\{\ell>2i\}} .
+\]
+Write $[f]=\sum_\ell w_\ell f(\ell)$.
+
+\begin{lemma}[Path moments]\label{l:moments}
+One has $[1]=1$ and $[P_iQ_j]=\delta_{ij}$. Every nonempty product of
+only $P$ functions has moment zero. The same assertion holds for products
+of only $Q$ functions.
+\end{lemma}
+\begin{proof}
+A pure $P$ product is constant on the pairs $(0,1),(2,3),\ldots$ and
+vanishes at $2m$. A pure $Q$ product vanishes at $0$ and is constant on
+$(1,2),(3,4),\ldots$. The two weights on each pair add to zero. On the
+support of $P_i$, the tail defining $Q_j$ contains both nodes if $j<i$,
+neither if $j>i$, and only the odd node if $j=i$. Its value and that
+node's weight are both $-1$.
+\end{proof}
+
+Put
+\[
+ U_A(\ell)=\alpha+\sum_i P_i(\ell)A_+^i+\sum_j Q_j(\ell)A_-^j,
+\]
+and define $U_B,U_C$ cyclically. The tensor
+\begin{equation}\label{e:path}
+ S=\sum_{\ell=0}^{2m} w_\ell U_A(\ell)U_B(\ell)U_C(\ell)
+\end{equation}
+is a sum of $2m+1$ simple tensors. To identify it modulo $\U$, sort the
+monomials in its expansion by the number of central variables.
+The all-central term has coefficient one. With two centers, a single
+$P$ or $Q$ has zero moment. With one center, equal signs give zero
+and opposite signs give a Kronecker delta. Three of these pairings
+are exactly the three required terms in \eqref{e:k}. The reversed
+pairings lie in \eqref{e:free}. With no center, three equal signs
+give zero. Every mixed cyclic string of three signs has a unique
+transition from $+$ to $-$, belonging respectively to $B_+C_-$,
+$C_+A_-$, or $A_+B_-$. The corresponding term is free. Thus
+$S-K_1\in\U$.
+
+This gives the actual old-variable corrections. For example, the terms
+of $S-K_1$ assigned to $B_+^j C_-^i$ have coefficient
+\begin{equation}\label{e:corr}
+ L^A_{ij}=[P_j Q_i U_A].
+\end{equation}
+Subtract $L^A_{ij}$ from $A_{ij}$ in \eqref{e:faces} and do the same on
+the other faces. Equations \eqref{e:path} and \eqref{e:corr} now give
+a decomposition of the whole boundary. Every coefficient is integral.
+The paired cancellations in Lemma~\ref{l:moments} remain valid in
+characteristic two.
+
+For arbitrary dimensions let $m$ be their median and $L$ their maximum.
+Truncate each wire at $m$, deleting excess edge variables from the path
+construction and restricting the Kronecker identities accordingly.
+At most one wire has elements beyond this truncation. For each such
+element add the missing pure two-star monomial from \eqref{e:k}.
+The completion uses $2m+1+L-m=L+m+1$ terms. Restore all old variables
+with Lemma~\ref{l:elim}, including those involving indices beyond $m$.
+Their path corrections are zero. Lemma~\ref{l:minor} attains the same
+count from below.
+
+Finally if $\lambda\ne0$, multiply $\alpha$ and the old $B$ block by
+$\lambda$, and $C_+$ by $\lambda^{-1}$. This invertible change leaves
+all face and double-star coefficients unchanged and sends the unit
+corner to $\lambda$. This proves the nonzero-corner part of
+Theorem~\ref{t:ordinary}.
+
+\section{Deleting the corner}\label{s:hollow}
+Taking the unit-corner decomposition and subtracting $\alpha\beta\gamma$
+costs at most one extra term. Why can an algorithm for the hollow boundary
+sometimes require that extra term? The square case isolates the obstruction.
+
+\paragraph{The square case.} Suppose $a=b=c=n$ and a completion of $K_0$
+has $2n+1$ terms. Lemma~\ref{l:minor} shows that its factors on each of
+the three legs are a basis. Record the terms in which each central
+coordinate occurs. All three pairwise double contractions by central
+coordinate functionals vanish. Independence on the remaining leg shows
+that the three recorded sets are pairwise disjoint. Each set has at
+least $n$ elements because its central slice has a protected $n\times n$
+identity block. For $n\ge2$ the required $3n$ positions do not fit into
+$2n+1$. For $n=1$ the three two-star monomials themselves give the
+three-term completion, as the lower bound predicts.
+
+For a rectangle, only one leg is guaranteed to form a basis when the
+largest flattening bound is met. The next argument supplies the missing
+independence information.
+
+\begin{proposition}\label{p:hollow}
+After a cyclic permutation put $c=\min(a,b,c)$. The least rank of a
+completion of $K_0$ is $a+b+1$ if $c=1$ and $a+b+2$ if $c\ge2$.
+\end{proposition}
+\begin{proof}
+Let $d=a+b+1$. Lemma~\ref{l:minor} gives the lower bound $d$. For $c=1$
+the $a+b+c$ terms of $K_0$ realize it. Assume henceforth $c\ge2$ and
+write a putative $d$-term completion as $\sum_{t=1}^d x_t y_t z_t$.
+The $x_t$ form a basis of $A_s$. Denote the coefficients of the central
+coordinates in $x_t,y_t,z_t$ by $u_t,v_t,w_t$, respectively. Let
+$I=\{t:v_t\ne0\}$ and $J=\{t:w_t\ne0\}$. There are no terms with two
+centers in the completion. Therefore
+\begin{equation}\label{e:double}
+ \sum_t v_tw_t x_t=0,\quad
+ \sum_t u_tv_t z_t=0,\quad
+ \sum_t u_tw_t y_t=0 .
+\end{equation}
+The first equation gives $I\cap J=\varnothing$.
+
+The $\beta$ slice is the direct sum of the mandatory rank-$a$ block
+on $A_+\otimes C_-$ and an arbitrary block on $A_-\otimes C_+$.
+Indeed, the only free face containing $\beta$ is $A_- B_s C_+$.
+The $\gamma$ slice has the analogous rank-$b$ block on $A_-\otimes B_+$
+and an arbitrary block on $A_+\otimes B_-$. Hence $|I|\ge a$ and
+$|J|\ge b$. The $\alpha$ slice contains a protected identity of size
+$c$ on $B_-\otimes C_+$.
+
+If $|I|=a$ and $|J|=b$, rank $a$ of the $\beta$ slice forces the
+$z_t$ for $t\in I$ to be independent. Rank $b$ of the $\gamma$ slice
+similarly forces independence of the $y_t$ for $t\in J$. The last
+two equations of \eqref{e:double} kill $u_t$ on $I\cup J$. Only one
+position remains for the $\alpha$ slice, contradicting $c\ge2$.
+
+If $|I|=a+1$ and $|J|=b$, the same reasoning on $J$ kills $u_t$
+there. Since $I\cup J$ is all positions and the $\alpha$ slice is
+nonzero, some $u_t$ on $I$ is nonzero. The middle equation of
+\eqref{e:double} gives a nontrivial dependence among the $z_t$ on $I$.
+Their span has dimension at most $a$ and contains the $C$-side image of
+the $\beta$ slice, whose dimension is at least $a$. Equality holds.
+The disjoint block description forces the free block to be zero, so
+this image, and the whole span of these $z_t$, is $C_-$. The $\alpha$
+slice uses only positions in $I$. Its $C$ factors then belong to $C_-$,
+contradicting the required $B_-C_+$ block.
+
+The last possibility is $|I|=a$, $|J|=b+1$. Independence of the $z_t$
+on $I$ forces $u_t=0$ there. The last equation of \eqref{e:double}
+gives a nontrivial dependence of the $y_t$ on $J$. Their span has
+dimension $b$ and equals the $B$-side image $B_+$ of the $\gamma$
+slice. The $\alpha$ slice would then use only $B_+$, again impossible.
+These cases exhaust the $d$ positions. The unit-corner construction
+with one extra term attains $d+1$.
+\end{proof}
+
+Combining Proposition~\ref{p:hollow} with Lemma~\ref{l:elim} completes
+the proof of Theorem~\ref{t:ordinary}.
+
+\section{A classification with three matrix weights}\label{s:weighted}
+Keep $H$ from \eqref{e:faces}. For square matrices $D_a,D_b,D_c$ of
+orders $a,b,c$ over $F$, respectively, replace $K_\lambda$ by
+\begin{align}
+ K_{D,\lambda}={}&\beta\sum_{i,i'} (D_a)_{ii'} A_+^i C_-^{i'}
+   +\gamma\sum_{j,j'} (D_b)_{jj'} B_+^j A_-^{j'}\notag\\
+   &+\alpha\sum_{k,k'} (D_c)_{kk'} C_+^k B_-^{k'}
+   +\lambda\alpha\beta\gamma .\label{e:weighted}
+\end{align}
+These matrices need not be symmetric. Off-diagonal entries couple
+different old wire indices, which is why specifying precisely which
+three single-star faces stay intact is important.
+
+\begin{theorem}[Matrix weights]\label{t:weighted}
+Let $p=\rk D_a$, $q=\rk D_b$, $r=\rk D_c$, $s=\min(p,q,r)$ and
+$m=\max(p+q,q+r,r+p)$. Over every field,
+\[
+ \R_F(H+K_{D,\lambda})=ab+bc+ca+m+
+ \begin{cases}
+     1,&\lambda\ne0,\\
+     \min(2,s),&\lambda=0.
+ \end{cases}
+\]
+\end{theorem}
+\begin{proof}
+Use Lemma~\ref{l:elim}. Factor $D_a$ into $p$ outer products with the
+$p$ left factors independent and the $p$ right factors independent
+(a full rank factorization). Its contribution pairs $p$ independent
+linear forms in $A_+$ with $p$ independent forms in $C_-$. The
+factorizations of $D_b,D_c$ similarly use $(B_+,A_-)$ and
+$(C_+,B_-)$. Each of the six spaces appears once, so all six changes
+of basis can be made simultaneously. Call the spans of the chosen
+linear forms the active spaces and retain each of the three centers.
+
+Project each edge space onto its active space, fixing that space
+pointwise. The projected free faces lie in the three free faces of the
+active problem. The mandatory tensor becomes the sum of three identity
+pairings of sizes $p,q,r$, together with its corner. Projection gives
+a lower bound by the minimum completion rank of this active problem.
+Conversely every active completion embeds into the original small
+spaces and each of its free terms remains admissible there. The minimum
+costs agree. The old-block charge continues to use the original dimensions
+$a,b,c$.
+
+If $s\ge1$, the nonzero-corner part follows from Section~\ref{s:path}
+on the active spaces and the zero-corner part from
+Proposition~\ref{p:hollow}. If $s=0$, permute cyclically to put
+$r=0$. The $A$ flattening has the protected blocks $I_p,I_q$ and,
+when present, the singleton $\lambda$. Their total rank is
+$p+q+\one_{\{\lambda\ne0\}}$. Taking the free part to be zero realizes
+exactly that cost by the two remaining pairings and the possible corner.
+The same argument includes $p=q=0$.
+\end{proof}
+
+\begin{example}[Degenerate edge weights]\label{ex:degenerate}
+Take $(a,b,c)=(2,2,1)$ over $\mathbb F_5$ and
+\[
+ D_a=\begin{pmatrix}1&2\\2&4\end{pmatrix},\quad
+ D_b=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad D_c=(3).
+\]
+The old blocks cost $8$. The ranks $(1,2,1)$ give $m=3$ and $s=1$.
+The total rank is $12$ both with and without the corner. Replacing
+$D_c$ by zero leaves the old blocks intact and makes the ranks $11$
+and $12$ for corners $0$ and $1$, respectively. The companion program
+exports all twelve terms for $D_c=(3)$ and corner zero.
+\end{example}
+
+\paragraph{Varying one edge pairing.}
+Theorem~\ref{t:weighted} predicts all three possible directions of
+change at the same ambient size. Table~\ref{tab:corner-control} fixes
+$a=b=c=2$, the field $\mathbb F_5$, and $D_a=D_b=I_2$. Within each
+row the only change to the target tensor is the deletion of the corner.
+The verifier constructs the six decompositions and compares each of their
+$9^3=729$ coefficients with the defining tensor. All 4,374 coefficients
+agree. The theorem supplies the lower bounds, so the constructed lengths
+in the table are optimal.
+
+\begin{table}[htbp]
+\centering
+\caption{Cost of deleting one corner at fixed size over $\mathbb F_5$.
+The change is the cost at $\lambda=0$ minus the cost at $\lambda=1$.}
+\label{tab:corner-control}
+\begin{tabular}{lrrr}\toprule
+Third weight $D_c$ & With corner & Without corner & Change\\\midrule
+$\operatorname{diag}(0,0)$ & 17 & 16 & $-1$\\
+$\operatorname{diag}(1,0)$ & 17 & 17 & $0$\\
+$\operatorname{diag}(1,1)$ & 17 & 18 & $+1$\\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Consequences and scope}\label{s:consequences}
+\paragraph{Extending a given algorithm.}
+Subadditivity and Theorem~\ref{t:ordinary} give
+\[
+ \R_F(\M_{n+1,n+1,n+1})\le\R_F(\M_{n,n,n})+3n^2+2n+1 .
+\]
+The $n$ saved products are measured relative to expanding the boundary
+into its $3n^2+3n+1$ coordinate monomials. An optimal decomposition of
+the full tensor can interact with the core. Consequently the equality
+for the boundary does not supply an equality for the difference of the
+two full ranks. Repeated unit extensions alone have a cubic leading term.
+
+For a concrete scale, the rational catalogue of Tilloy \cite{tilloy}
+gives a 432-by-432 product in $19{,}665{,}128$ products. Its core recipe
+uses $432=18\cdot 24$ and $3{,}031\cdot 6{,}488=19{,}665{,}128$.
+Appending the exact boundary costs $3(432)^2+2(432)+1=560{,}737$.
+This gives a full 433-by-433 algorithm over $\mathbb Q$ with
+$20{,}225{,}865$ products. The entry for side 433 in the same pinned
+catalogue uses $20{,}226{,}296$. The difference of 431 is a comparison
+to those specific published recipes. The lower bound proved here
+concerns the $560{,}737$-term correction.
+
+\paragraph{Specialization.} Fix $a,b,c\ge2$ and write
+$h=ab+bc+ca+1+\max(a+b,b+c,c+a)$. The polynomial curve
+$K_0+H+t\alpha\beta\gamma$ has generic rank $h$ over $F(t)$ and rank
+$h+1$ at the origin. The nonzero-corner construction is rational in
+$t$, since it uses only the scalings $t,t^{-1}$. Hence the geometric
+border rank of $\Sh_0$ over an algebraic closure is at most $h$.
+This proves a strict separation of exact rank and geometric border
+rank for this family. It leaves the exact border rank open.
+
+There is also a finite-field-sensitive version for powers. If $F$
+contains at least $k+1$ distinct nonzero elements, interpolate the
+degree-at-most-$k$ tensor-valued polynomial $\Sh_t^{\otimes k}$ from
+its values at those elements to recover $\Sh_0^{\otimes k}$. Distributing
+the scalar interpolation weights across simple tensors gives
+$\R_F(\Sh_0^{\otimes k})\le(k+1)h^k$. This hypothesis specifies the
+field used for the interpolation, whereas the exact ranks in
+Theorems~\ref{t:ordinary} and~\ref{t:weighted} hold over every field.
+
+\paragraph{A sparse family.}
+Equation~\eqref{e:corr} also identifies ordinary face monomials that can
+be deleted at exactly unit cost. Number the indices on each wire from
+zero and let $m$ be the median of $a,b,c$. On each of the three faces
+retain an arbitrary set of cells $E_A,E_B,E_C$ containing every in-range
+cell $0\le i\le j<m$ in its cyclic indexing. For the ordinary full-rank
+edge pairings,
+\[
+ \R_F(\Sh_{\lambda,E})=
+ |E_A|+|E_B|+|E_C|+1+\max(a+b,b+c,c+a)
+ +\one_{\{\lambda=0,\min(a,b,c)\ge2\}} .
+\]
+Indeed $P_jQ_i=0$ on the path when $i>j$, and the correction also
+vanishes if either index is outside the active median. Thus every
+permitted deletion removes a standalone simple tensor in the constructed
+upper bound. This remains true after the diagonal scaling for nonzero
+$\lambda$ (the coordinate monomial itself has total scaling one).
+For a hollow boundary of minimum dimension one, use the uncorrected
+face monomials and the three two-star sums. The reverse bound follows
+by adding back the missing cells, one simple tensor per cell, and
+applying Theorem~\ref{t:ordinary}. An arbitrary mask on the faces need
+not permit these deletions. Characterizing masks outside this sufficient
+condition is a separate question.
+
+\section{Verification of the constructions}\label{s:verify}
+Run \texttt{python scripts/verify.py} with Python 3.9 or later to
+reproduce Table~\ref{tab:corner-control} and the checks below. The verifier
+uses the standard library. Its output coordinate $(i,k)$ corresponds
+to $C_{ki}$ in the trilinear convention.
+
+\paragraph{Integer path construction.}
+For 136 rectangular or square boundaries and ten hollow squares, the
+verifier compares the expanded sparse decomposition with the tensor
+defined directly by its index triples. Equality of the two dictionaries
+also checks the zero coefficients. Deleting the first summand makes the
+comparison fail in all 136 full-boundary cases. A separate implementation
+of individual term lookup gives the same factors as the sequential generator.
+
+\paragraph{Matrix weights.}
+With a fixed seed the verifier generates matrices of prescribed rank,
+mixing their rows and columns independently. It checks 642 tensors in
+each of $\mathbb F_2,\mathbb F_3,\mathbb F_5,\mathbb F_{101}$.
+All 2,568 expansions match their targets, with 75,604 simple summands
+in total. Table~\ref{tab:corner-control} is a separate six-case control
+in which the third edge pairing and the corner can be inspected directly.
+The repository includes the full twelve-term decomposition of
+Example~\ref{ex:degenerate} at corner zero.
+
+\paragraph{End-to-end test at side 433.}
+We evaluated the full algorithm of Section~\ref{s:consequences} on one
+fixed pseudorandom input pair modulo 1009 and a second pair modulo 10007.
+Each evaluation used all $20{,}225{,}865$ bilinear products. All $433^2
+=187{,}489$ output entries in each run agreed with conventional modular
+matrix multiplication. These two tests exercise the implementation,
+including the interface between the 432-dimensional core and the shell.
+The upper bound over $\mathbb Q$ follows from composing the rational
+core with the integral boundary identity. To replay the tests, install
+NumPy and threadpoolctl and run \texttt{python scripts/verify433.py --fetch}.
+The script verifies the upstream coefficient files by SHA-256.
+
+\paragraph{Contributions.}
+This work was carried out under the Surd AI project. GPT-6.2 Astra was
+used in developing the constructions and proofs, implementing and checking
+the decompositions, searching related literature, and drafting and editing
+the manuscript.
+
+\appendix
+\section{A complete small example}\label{a:example}
+Consider the first square where the two ranks differ, $a=b=c=2$.
+Here is a seventeen-term recipe without any rank search. On leg $A$,
+write $p_i=A_+^i$ and $q_j=A_-^j$ for $i,j\in\{0,1\}$. Use the five
+forms in the table below and use the cyclic copies of the same table
+on the other two legs.
+\begin{center}
+\begin{tabular}{crl}\toprule
+Node & Sign & $U_A$\\\midrule
+0 & $+1$ & $\alpha+p_0$\\
+1 & $-1$ & $\alpha+p_0-q_0$\\
+2 & $+1$ & $\alpha+p_1-q_0$\\
+3 & $-1$ & $\alpha+p_1-q_0-q_1$\\
+4 & $+1$ & $\alpha-q_0-q_1$\\\bottomrule
+\end{tabular}
+\end{center}
+Start with the five products in \eqref{e:path}. The correction matrix
+of linear forms to subtract on the $A$ face is
+\[
+ (L^A_{ij})_{i,j=0,1}=
+  \begin{pmatrix}U_A(1)&-q_1\\0&U_A(3)\end{pmatrix}.
+\]
+For instance its upper-right entry is $U_A(3)-U_A(2)=-q_1$.
+Add the four terms $(A_{ij}-L^A_{ij})B_+^j C_-^i$ and their two cyclic
+copies. This gives five plus twelve products. As an individual
+coefficient check, $\alpha B_+^0 C_-^0$ has coefficient
+$[P_0Q_0]=1$ in the path sum and coefficient $-1$ in the first face
+correction. It vanishes in the target, whereas $A_+^0\beta C_-^0$
+survives with coefficient one. The corner coefficient is
+$1-1+1-1+1=1$.
+
+The lower bound can be read directly at this size. Quotienting out
+three old blocks costs $4+4+4$ terms. The protected five columns on a
+leg force another five. After deleting the corner, equality at five
+would give three disjoint central supports, each of size at least two,
+in a set of size five. An additional term subtracting the corner from
+the displayed construction is thus optimal.
+
+\section{Comparing the boundary with familiar tensors}\label{a:slices}
+The full boundary of the smallest cube is the two-by-two product with
+one coordinate monomial removed. To see the classical connection,
+consider the term $(A_{21}+A_{22})B_{11}(C_{12}-C_{22})$ in Strassen's
+algorithm, with one-based indices and the trace convention. Its three
+coefficient matrices have rank one and the trace of their product is
+one. Write those matrices as $u_1v_2^T,u_2v_3^T,u_3v_1^T$. Then the
+product of the pairings $v_i^T u_i$ is one. Rescale the constituent
+vectors, keeping the three matrices fixed, to make all pairings one.
+On wire $i$, extend $u_i$ by a basis of $\ker(v_i^T)$. The resulting
+three changes of basis preserve the matrix multiplication tensor and
+take the chosen term to a specified coordinate corner. Subtracting it
+leaves six terms. Adding a corner to a decomposition of the difference
+would give the full two-by-two product, whose rank is seven
+\cite{strassen,winograd}. This explains the classical origin of the first
+full-boundary entry in the table.
+
+For larger squares one can distinguish the shell from full multiplication
+using only slices.
+\begin{proposition}
+For $a=b=c=n\ge1$ and every corner weight $\lambda$, the largest
+ordinary matrix rank of a one-leg slice of $\Sh_\lambda$ is $3n+1$,
+on each of its three legs.
+\end{proposition}
+\begin{proof}
+Fix the first input $A=\left(\begin{smallmatrix}X&x\\u&\alpha\end{smallmatrix}\right)$.
+At $B=\left(\begin{smallmatrix}Y&y\\z&t\end{smallmatrix}\right)$ the output of its slice is
+\[
+ \begin{pmatrix}xz&Xy+xt\\ uY+\alpha z&uy+\lambda\alpha t\end{pmatrix}.
+\]
+The input blocks $Y,z,(y,t)$ contribute at most $n,n,n+1$ dimensions
+to the image, respectively. Choose $X=I$, $x=e_1$, $u=e_1^T$ and
+$\alpha=0$. The $Y$ block fills the last row restricted to the first
+$n$ columns. The $z$ block occupies an independent $n$-dimensional
+space in the top left. The last column is the image of $(y,t)$ under
+$\left(\begin{smallmatrix}I&e_1\\e_1^T&0\end{smallmatrix}\right)$,
+which is invertible even in characteristic two. The three contributions
+are independent. Cyclic symmetry gives the other legs.
+\end{proof}
+For $n\ge2$, $3n+1<(n+1)^2$. Therefore the square shell has no
+invertible slice, whereas multiplication in a unital algebra of the
+same dimension has one at its unit. This excludes a direct identification
+with such a multiplication tensor. The argument only concerns isomorphism
+in the given format.
+
+\section{Recovering the coefficients for matrix weights}
+The proof of Theorem~\ref{t:weighted} uses a projection to establish the
+lower bound. To implement the upper bound, it is useful to describe how
+to lift a decomposition on the active dimensions without paying for a
+second set of old blocks. The following procedure works over a field with
+exact arithmetic.
+
+\paragraph{Factor the three pairings.}
+For a nonzero residual weight matrix $D$ choose a nonzero entry
+$D_{ij}$. Record the outer product
+$D_{:j}(D_{i:}/D_{ij})$ and subtract it. The residual has a zero $i$th
+row and a zero $j$th column. After permuting the pivot to the leading
+position, the remaining block is the Schur complement of that pivot,
+so the rank has dropped by one. Repeating yields exactly $\rk D$ pairs.
+The recorded left forms are independent, as successive residuals
+vanish on each earlier pivot row and the new pivot is nonzero. The
+right forms are independent by the corresponding column argument.
+Apply this procedure on each wire and express its active coordinates
+as the resulting pairs of linear forms in physical edge variables.
+
+\paragraph{Lift a face correction.}
+When the proof takes the free part to be zero, directly emit the
+rank-one factors of each pairing and the corner if present. For the
+other branches, use the path with the specified scaling and, in the
+hollow case, its single corner subtraction.
+Use the construction on the active dimensions to write its small
+sum as the mandatory active tensor plus its three free faces. Suppose
+one term of the first free face is $L\,v\,w$, with
+$L\in A_s$, $v=\sum_j v_j B_+^j$ and $w=\sum_i w_i C_-^i$ expressed
+in the full physical coordinates. For each physical cell $(i,j)$,
+add $v_jw_i L$ to a correction accumulator $L^A_{ij}$. The lifted
+path sum then contributes $\sum_{ij}L^A_{ij}B_+^j C_-^i$ on that
+face. Restore the old block by emitting exactly one product per cell,
+$(A_{ij}-L^A_{ij})B_+^j C_-^i$. Repeat this accumulation on the two
+cyclic faces. At cells outside the support of all lifted forms, the
+accumulator is zero and the emitted term is the original face monomial.
+The single product per physical cell is what keeps the charge at
+$ab+bc+ca$, including for singular weights.
+
+\paragraph{Audit the expansion.}
+For dimensions $(a,b,c)$ a physical left position $(i,j)$ has index
+$i(b+1)+j$, a right position $(j,k)$ has index $j(c+1)+k$ and an output
+position $(i,k)$ has index $i(c+1)+k$, all zero-based. Expand each
+sparse term by multiplying one coefficient from each of its three
+maps and summing under that triple of indices. On a one-star face
+the target coefficient is one, on an edge pairing it is the specified
+matrix entry, and at the corner it is $\lambda$. All other coordinates
+have coefficient zero. This check includes off-diagonal couplings of
+the weights and would detect, for example, a transposition of a
+nonsymmetric edge weight.
+
+\begingroup
+\small
+\begin{thebibliography}{10}
+\raggedright
+\setlength{\itemsep}{3pt plus 1pt minus 1pt}
+\bibitem{bini} D. Bini, M. Capovani, F. Romani, and G. Lotti.
+$O(n^{2.7799})$ complexity for $n\times n$ approximate matrix
+multiplication. \emph{Information Processing Letters} 8 (1979), 234--235.
+\href{https://doi.org/10.1016/0020-0190(79)90113-3}{doi:10.1016/0020-0190(79)90113-3}.
+\bibitem{derksen} H. Derksen. Matrix completion and tensor rank.
+\emph{Linear and Multilinear Algebra} 64 (2016), 680--685.
+\href{https://doi.org/10.1080/03081087.2015.1083565}{doi:10.1080/03081087.2015.1083565}.
+\bibitem{higham} N. J. Higham. Exploiting fast matrix multiplication
+within the Level 3 BLAS. \emph{ACM Transactions on Mathematical Software}
+16 (1990), 352--368.
+\href{https://doi.org/10.1145/98267.98290}{doi:10.1145/98267.98290}.
+\bibitem{landsberg} J. M. Landsberg. \emph{Geometry and Complexity Theory}.
+Cambridge University Press, 2017. \href{https://doi.org/10.1017/9781108183192}{doi:10.1017/9781108183192}.
+\bibitem{schonhage} A. Sch\"onhage. Partial and total matrix multiplication.
+\emph{SIAM Journal on Computing} 10 (1981), 434--455.
+\href{https://doi.org/10.1137/0210032}{doi:10.1137/0210032}.
+\bibitem{strassen} V. Strassen. Gaussian elimination is not optimal.
+\emph{Numerische Mathematik} 13 (1969), 354--356.
+\href{https://doi.org/10.1007/BF02165411}{doi:10.1007/BF02165411}.
+\bibitem{peeling} M. Thottethodi, S. Chatterjee, and A. R. Lebeck.
+Tuning Strassen's matrix multiplication for memory efficiency.
+\emph{Supercomputing '98}, 1998.
+\href{https://doi.org/10.1109/SC.1998.10045}{doi:10.1109/SC.1998.10045}.
+\bibitem{tilloy} A. Tilloy. \emph{Explicit matrix multiplication schemes}.
+Rational catalogue, revision \texttt{906edce8c315}, entries
+\href{https://github.com/AntoineTilloy/explicit-matmul-schemes/blob/906edce8c315a30ca1890fd240280b1b12fe9507/schemes/432.json}{432}
+and
+\href{https://github.com/AntoineTilloy/explicit-matmul-schemes/blob/906edce8c315a30ca1890fd240280b1b12fe9507/schemes/433.json}{433}.
+\bibitem{vrana} P. Vrana. Partial and weighted matrix multiplication.
+\href{https://arxiv.org/abs/2408.15728}{arXiv:2408.15728}, 2024.
+\bibitem{winograd} S. Winograd. On multiplication of $2\times2$ matrices.
+\emph{Linear Algebra and its Applications} 4 (1971), 381--388.
+\href{https://doi.org/10.1016/0024-3795(71)90009-7}{doi:10.1016/0024-3795(71)90009-7}.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,46 @@
+{
+  "seed": 260114,
+  "cases_by_prime": {
+    "2": 642,
+    "3": 642,
+    "5": 642,
+    "101": 642
+  },
+  "tensors_verified": 2568,
+  "rank_one_terms_checked": 75604,
+  "rank_corner_branches": [
+    [
+      0,
+      false
+    ],
+    [
+      0,
+      true
+    ],
+    [
+      1,
+      false
+    ],
+    [
+      1,
+      true
+    ],
+    [
+      2,
+      false
+    ],
+    [
+      2,
+      true
+    ],
+    [
+      3,
+      false
+    ],
+    [
+      3,
+      true
+    ]
+  ],
+  "input_and_terms_sha256": "e3211ce61dc6382ba29d7bad1ab9709ac258c330cb004bfce2a33b40e13688ad"
+}
