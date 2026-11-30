@@ -1,0 +1,22 @@
+{
+  "independent_standalone": true,
+  "decimal_precision": 70,
+  "standalone_margin_lower": 10047.154948676804,
+  "uniform_threshold_log2": 43969473469026,
+  "all_size_uniform_margin_before_field_descent": 106461.63394696242,
+  "common_degree_for_all_positive_characteristics_at_base_seed": 330949,
+  "finite_field_first_gap_descent_bits_at_most": 38,
+  "all_components_recounted": true,
+  "published_canonical_parameters": {
+    "epsilon": "1/1000",
+    "D": 64,
+    "R": 512,
+    "L": 4096000,
+    "J": 4097022,
+    "H": 23,
+    "N": 376832000,
+    "k": 376832000
+  },
+  "published_canonical_log2_all_n_threshold_lower": 27925765320075116544000000000,
+  "quotient_floor_of_canonical_log_lower_to_our_uniform_log": 635117119147383
+}

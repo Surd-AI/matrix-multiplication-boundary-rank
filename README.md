@@ -62,6 +62,36 @@ Tilloy's dense table gives 7,053,818,618 and 282,511,299,380 at sides 3,645 and 
 
 At side 3,645 the comparison measures the gain from outer-kernel cancellation and two-level cropping within the project. At side 192,080 both constructions use the same selected slots, isolating the gain from the correction formula. The large tensor was verified through its local identities and coefficient probes. [Side 192,080 verification](certificates/integer-192080.json)
 
+## Finite thresholds near exponent 2.25
+
+How large is "sufficiently large"? Write $R_F(n)$ for the bilinear rank of a full square product over a field $F$. For each row the construction gives $R_F(n)<n^\tau$ over every field for **every integer** $n\ge 2^b$. The earlier and revised values below are exponents of the side length. Even the revised thresholds are far beyond practical matrix sizes.
+
+| Target $\tau$ | Earlier sufficient $b$ | Revised sufficient $b$ | Reduction in $b$ | Chain steps replayed |
+|---:|---:|---:|---:|---:|
+| 2.2505 | 833,281,126,985,647 | 766,728,484,222,774 | 7.99% | 101,237 |
+| 2.2501 | 699,053,701,556,728,436 | 604,326,442,783,867,571 | 13.55% | 1,156,616 |
+
+The construction changes the initial sequence of packing steps and pays for the resulting endpoint sizes and field descent. The integer replay checks the chain lengths, charges, and final inequalities using the supplied endpoint and gap data. Run it from the repository root with Python 3.
+
+~~~sh
+python -B exponent/eighth/replay_paths.py
+~~~
+
+The **lower bound** concerns the resources of a restricted construction. For a target $\tau=9/4+\varepsilon$, an exact chain in the full ordinary interpolation-grid model needs a certified square side $V$ satisfying $\log V=\Omega(\varepsilon^{-4}\log(1/\varepsilon))$ as $\varepsilon\to0^+$. Its hypotheses include full grid costs, per-step exactness, terminal polynomial costs and the specified endpoint charges. The number **2.2501** in the table is an upper-bound target for the multiplication count. The model obstruction gives no universal lower bound of 2.2501 on the matrix multiplication exponent. [Numerical certificates](exponent/eighth/certificates.json) · [Replay results](exponent/eighth/independent.json) · [Model and lower-bound argument](docs/GRID-BOUND.md)
+
+## What Lean checks
+
+A companion investigation into rank-22 candidates for 3-by-3 multiplication produced an explicit polynomial implication. For every rational vector $x$ of length nine, vanishing of the 18 projected coordinates $q(x)$ forces all 24 quotient coordinates $z(x)$ to vanish. Lean checks six quartic identities and the remaining coordinate identities. The archived compilation used Lean 4.30.0 and the mathlib revision pinned in the build file. The boundary theorem in the paper has a mathematical proof, and the exponent thresholds above have a Python arithmetic replay. The Lean certificate covers the polynomial implication in the companion investigation. [Proof](lean/BaseSquare.lean) · [Coordinate definitions](lean/SplitSquareData.lean) · [Compiler and axiom report](lean/base-square-verification.txt)
+
+To build the two modules with Lean and Lake installed:
+
+~~~sh
+cd lean
+lake update
+lake exe cache get
+lake build
+~~~
+
 ## Verify the construction
 
 Run from the repository root with Python 3.9 or later. The verifier uses the standard library and works offline.

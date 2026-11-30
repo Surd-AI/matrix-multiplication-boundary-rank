@@ -26,6 +26,11 @@ def public_files():
     }.items():
         names.update(p.relative_to(ROOT).as_posix() for p in (ROOT/folder).iterdir()
                      if p.is_file() and p.suffix in suffixes)
+    for folder in ("lean", "exponent"):
+        names.update(p.relative_to(ROOT).as_posix() for p in (ROOT/folder).rglob("*")
+                     if p.is_file() and ".lake" not in p.parts
+                     and (p.name == "lean-toolchain" or p.suffix in {".lean", ".toml", ".txt", ".json", ".py"})
+                     and p.name != "lake-manifest.json")
     if (ROOT/"LICENSE").is_file():
         names.add("LICENSE")
     return {name: (ROOT/name).read_bytes() for name in sorted(names)}

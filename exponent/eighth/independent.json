@@ -1,0 +1,24 @@
+[
+  {
+    "exponent": "4501/2000",
+    "replayed": 101237,
+    "single": 764834815878127,
+    "all": 766728484222774,
+    "actual_terminal_bits": 8773,
+    "base_field_extension_degree": 958040,
+    "margin_integer_floor": 875815,
+    "uniform_margin_integer_floor": 115111,
+    "worst_gap_at": 7544418465
+  },
+  {
+    "exponent": "22501/10000",
+    "replayed": 1156616,
+    "single": 604177097334207593,
+    "all": 604326442783867571,
+    "actual_terminal_bits": 44707,
+    "base_field_extension_degree": 12335648,
+    "margin_integer_floor": 1569125,
+    "uniform_margin_integer_floor": 11780866,
+    "worst_gap_at": 505671373874
+  }
+]
