@@ -15,7 +15,7 @@ Read the verifier's result, then open [the manuscript PDF](../paper/main.pdf) ne
 
 ## Publish the repository on GitHub
 
-1. Sign in to the intended GitHub account, choose **New repository**, select its owner and the desired visibility, and enter `matrix-multiplication-shells` as the name. When importing this local history, create an empty remote repository. Copy the remote URL shown by GitHub. [Create a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository)
+1. Sign in to the intended GitHub account, choose **New repository**, select its owner and the desired visibility, and enter `matrix-multiplication-boundary-rank` as the name. When importing this local history, create an empty remote repository. Copy the remote URL shown by GitHub. [Create a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository)
 2. In a copy containing Git history, inspect `git status`, `git log -1` and `git remote -v`. The prepared local branch is `codex/research-release`. If starting from the repository ZIP, extract it, open the directory containing `paper/` and initialize its history using the commands below. Before committing, include the license file if the author has chosen a code license.
 
    ```sh

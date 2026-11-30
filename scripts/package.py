@@ -11,7 +11,7 @@ import zipfile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECT = "matrix-multiplication-shells"
+PROJECT = "matrix-multiplication-boundary-rank"
 ARXIV = "matrix-shells-arxiv.tar.gz"
 PDF = "matrix-shells-paper.pdf"
 REPO = PROJECT + ".zip"
