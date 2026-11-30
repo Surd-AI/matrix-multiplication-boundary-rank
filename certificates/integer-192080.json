@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "ex105": "5be07a72963435bf97922ac990451ee434763b7516e3c588f1743e03daeb81ff",
+    "w4e": "c282269dfbc65f6d0076df036c2825622f92285052af501a429d92318d24a178"
+  },
+  "full": {
+    "triples": {
+      "0": 105,
+      "1": 23876,
+      "2": 699551,
+      "3": 434093
+    },
+    "correction_nodes_by_cardinality": {
+      "0": 1,
+      "1": 12,
+      "2": 66,
+      "3": 124,
+      "4": 3
+    }
+  },
+  "subset": {
+    "triples": {
+      "0": 93,
+      "1": 16380,
+      "2": 488066,
+      "3": 299818
+    },
+    "correction_nodes_by_cardinality": {
+      "0": 1,
+      "1": 12,
+      "2": 66,
+      "3": 98
+    }
+  },
+  "local_identities": 3720,
+  "macro_states_per_polynomial": 16777216,
+  "independent_polynomials": 3,
+  "direct_small_packet": {
+    "d": 1,
+    "domain": "Z[1/2]",
+    "all_coefficients": 1157625,
+    "nonzero": 105,
+    "common_denominators": [
+      1,
+      16,
+      1
+    ]
+  },
+  "full105_comparison": {
+    "delta_in_d_minus_one": [
+      160407,
+      771495,
+      1587515,
+      1753826,
+      1125609,
+      431481,
+      97526,
+      12144,
+      642,
+      -2,
+      0,
+      0,
+      0
+    ],
+    "first_reversal": 341
+  },
+  "full_square": {
+    "n": 192080,
+    "rank": 272791353326325,
+    "source_public_full105": 276376999218750,
+    "corrected_original_on_same93": 275369783203125,
+    "saving_same93": 2578429876800,
+    "integer_outer_coefficients": 15625,
+    "whole_square_array_expanded": false,
+    "random_access_probes": 75,
+    "outer_sha256": "22e97d7f68e3bc889b1100f1031aa994b01981d1268db858997910e63db8f071"
+  }
+}

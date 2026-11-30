@@ -1,0 +1,18 @@
+{
+  "n": 3645,
+  "rank": 6688787345,
+  "saved": 785464,
+  "per_packet": [
+    130896,
+    130896,
+    260280,
+    1440,
+    130896,
+    131056
+  ],
+  "physical_equality_orbits": 186395,
+  "coarse_tensor_coefficients": 15625,
+  "random_and_endpoint_rank_queries": 3417,
+  "tested_macro_patterns_per_packet": 10632,
+  "full_square_expanded": false
+}

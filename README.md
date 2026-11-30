@@ -18,6 +18,50 @@ Deleting the all-new corner raises the answer by one exactly when $\min(a,b,c)\g
 
 The weighted theorem replaces the three edge pairings by arbitrary matrices of ranks $p,q,r$. Keep the three old-block faces fixed. With $m=\max(p+q,q+r,r+p)$, the answer is $ab+bc+ca+m+1$ at a nonzero corner and $ab+bc+ca+m+\min(2,p,q,r)$ at a zero corner.
 
+## Verified multiplication counts for full square products
+
+Each row counts scalar products of linear forms for two arbitrary square inputs of the indicated side. At side 433 over the rationals, the construction saves **431 products** against Tilloy's explicit catalogue entry. The other rows compare constructions under the specified rules. These finite comparisons establish upper bounds. Global priority, the minimum rank of each full product, and wall-clock speed remain open in this comparison.
+
+### Binary field
+
+| Side | Comparator | Surd AI | Products saved | Reduction | Comparison basis | Verification |
+|---:|---:|---:|---:|---:|---|---|
+| 15 | 2,011 | 2,007 | 4 | 0.20% | Public composition | All coefficients |
+| 37 | 24,783 | 22,381 | 2,402 | 9.69% | Public composition | All coefficients |
+| 38 | 25,574 | 23,465 | 2,109 | 8.25% | DIS crop | All coefficients |
+| 41 | 32,669 | 29,721 | 2,948 | 9.02% | Public composition | All coefficients |
+| 42 | 33,586 | 31,003 | 2,583 | 7.69% | DIS crop | All coefficients |
+| 44 | 36,110 | 35,860 | 250 | 0.69% | Public composition | All coefficients |
+| 45 | 42,051 | 38,501 | 3,550 | 8.44% | Public composition | All coefficients |
+| 60 | 86,118 | 85,780 | 338 | 0.39% | Public composition | All coefficients |
+| 61 | 97,099 | 90,581 | 6,518 | 6.71% | Public composition | All coefficients |
+| 62 | 100,088 | 93,093 | 6,995 | 6.99% | Public composition | All coefficients |
+| 63 | 102,266 | 99,232 | 3,034 | 2.97% | Public composition | All coefficients |
+| 243 | 4,481,790 | 4,218,855 | 262,935 | 5.87% | Public composition | Composition |
+| 969 | 206,907,392 | 196,828,517 | 10,078,875 | 4.87% | Public composition | Composition |
+| 3,645 | 7,763,236,000 | 6,688,787,345 | 1,074,448,655 | 13.84% | Public composition | Composition |
+
+The two DIS baselines crop public Drevet-Islam-Schost schemes at sides 40 and 44. The other baselines compose field-compatible schemes using the archived blocking, padding and tensor-product rules. The first eleven Surd AI constructions were checked coefficient by coefficient, including two independent checks at side 61. The larger constructions were verified through their constituent identities. For context, earlier project constructions at sides 61, 62 and 3,645 already used 95,480, 96,776 and 7,511,052,640 products respectively. [DIS paper](https://cs.uwaterloo.ca/~eschost/publications/DrIsSc09.pdf) · [Pinned catalogue](https://github.com/solven-eu/matmulcatalog/tree/4a63ff16e773b190b96f4ea067d9ffb7867e4b49) · [Side 3,645 verification](certificates/binary-3645.json)
+
+### Rational coefficients
+
+| Side | Comparator | Surd AI | Products saved | Reduction | Comparison basis | Verification |
+|---:|---:|---:|---:|---:|---|---|
+| 433 | 20,226,296 | 20,225,865 | 431 | 0.0021% | Tilloy catalogue entry | Construction and two modular runs |
+| 3,645 | 6,727,760,538 | 6,625,581,335 | 102,179,203 | 1.52% | Public packet composition | Composition |
+| 14,406 | 277,076,124,105 | 270,104,886,837 | 6,971,237,268 | 2.52% | Public 38-slot composition | Composition and factor checks |
+
+Tilloy's dense table gives 7,053,818,618 and 282,511,299,380 at sides 3,645 and 14,406. The table above uses the smaller counts obtained by composing the original public packets. For side 433 the repository includes an [end-to-end verifier](scripts/verify433.py). [Tilloy's side-433 entry](https://github.com/AntoineTilloy/explicit-matmul-schemes/blob/906edce8c315a30ca1890fd240280b1b12fe9507/schemes/433.json) · [Dense table at the same revision](https://github.com/AntoineTilloy/explicit-matmul-schemes/blob/906edce8c315a30ca1890fd240280b1b12fe9507/comparisons/closure.csv) · [Solomonik-Bläser packet constructions](https://arxiv.org/abs/2610.26563v2) · [Comparison counts](certificates/rational-controls.json) · [Side 14,406 verification](certificates/rational-14406.json)
+
+### Integer coefficients
+
+| Side | Comparator | Surd AI | Products saved | Reduction | Comparison basis | Verification |
+|---:|---:|---:|---:|---:|---|---|
+| 3,645 | 6,826,275,061 | 6,807,736,060 | 18,539,001 | 0.27% | Earlier Surd AI allocation | Composition |
+| 192,080 | 275,369,783,203,125 | 272,791,353,326,325 | 2,578,429,876,800 | 0.94% | Original correction on the same 93 slots | Composition and coefficient probes |
+
+At side 3,645 the comparison measures the gain from outer-kernel cancellation and two-level cropping within the project. At side 192,080 both constructions use the same selected slots, isolating the gain from the correction formula. The large tensor was verified through its local identities and coefficient probes. [Side 192,080 verification](certificates/integer-192080.json)
+
 ## Verify the construction
 
 Run from the repository root with Python 3.9 or later. The verifier uses the standard library and works offline.

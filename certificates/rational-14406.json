@@ -1,0 +1,23 @@
+{
+  "field": "Q",
+  "n": 14406,
+  "rank": 270104886837,
+  "packet": 66976691408,
+  "tail": 2198121205,
+  "outer_rank": 153,
+  "original_public_composition": 277076124105,
+  "public_dense": 282511299380,
+  "saved_against_public_composition": 6971237268,
+  "saved_against_table": 12406412543,
+  "large_nonzero_packet_factor_checks": 390,
+  "small_packet_integer_outputs": [
+    38,
+    9728
+  ],
+  "public_LITA_leaf_sizes": [
+    48,
+    50
+  ],
+  "source_rank_formula_checked": true,
+  "full_14406_tensor_expanded": false
+}
