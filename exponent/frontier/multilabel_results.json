@@ -1,0 +1,90 @@
+[
+  {
+    "tau": [
+      2371,
+      1000
+    ],
+    "c": 1,
+    "d": 1722,
+    "k": 51,
+    "label_dimensions": 45,
+    "log2_q": 121,
+    "log2_w": 5445,
+    "log2_h": 5445,
+    "input_strassen_power": 5818,
+    "extraction_power": 1,
+    "extraction_log2_cost_upper": 7293,
+    "log2_side": 288958,
+    "log10_side_upper": 86986,
+    "strict_margin_units": 277360000000,
+    "margin_units_denominator": 2560000000,
+    "old_single_label_log10_side_upper": 432761,
+    "old_to_new_budget_ratio": 4.975064952980939
+  },
+  {
+    "tau": [
+      2321,
+      1000
+    ],
+    "c": 1,
+    "d": 6317,
+    "k": 134,
+    "label_dimensions": 81,
+    "log2_q": 247,
+    "log2_w": 20007,
+    "log2_h": 20007,
+    "input_strassen_power": 21379,
+    "extraction_power": 1,
+    "extraction_log2_cost_upper": 36448,
+    "log2_side": 2722324,
+    "log10_side_upper": 819502,
+    "strict_margin_units": 7206161632000,
+    "margin_units_denominator": 2560000000,
+    "old_single_label_log10_side_upper": 5142231,
+    "old_to_new_budget_ratio": 6.274824222515625
+  },
+  {
+    "tau": [
+      226,
+      100
+    ],
+    "c": 4,
+    "d": 881744,
+    "k": 6382,
+    "label_dimensions": 813,
+    "log2_q": 5607,
+    "log2_w": 4558491,
+    "log2_h": 1031515,
+    "input_strassen_power": 4871223,
+    "extraction_power": 3,
+    "extraction_log2_cost_upper": 36020008,
+    "log2_side": 19777675332,
+    "log10_side_upper": 5953673606,
+    "strict_margin_units": 41026347468800,
+    "margin_units_denominator": 256000000,
+    "old_single_label_log10_side_upper": 65328517747,
+    "old_to_new_budget_ratio": 10.97280806276702
+  },
+  {
+    "tau": [
+      2251,
+      1000
+    ],
+    "c": 16,
+    "d": 103496017,
+    "k": 365850,
+    "label_dimensions": 2896,
+    "log2_q": 298046,
+    "log2_w": 863141216,
+    "log2_h": 35173080,
+    "input_strassen_power": 922356503,
+    "extraction_power": 40,
+    "extraction_log2_cost_upper": 109058055750,
+    "log2_side": 514794272628760,
+    "log10_side_upper": 154968519889436,
+    "strict_margin_units": 928371277469440000,
+    "margin_units_denominator": 2560000000,
+    "old_single_label_log10_side_upper": 2956286694929633,
+    "old_to_new_budget_ratio": 19.07669181482038
+  }
+]

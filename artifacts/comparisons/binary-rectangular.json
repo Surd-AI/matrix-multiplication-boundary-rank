@@ -1,0 +1,477 @@
+{
+  "max_dimension": 64,
+  "passes": 6,
+  "distinct_public_catalogue_shapes": 2216,
+  "catalogue_sha256": "5e74d1c5520a81cc79064f00f2f29385541f4fea82ddff9cfb415452ef4e8ae0",
+  "initial_comparison_sha256": "577bc898d5f68f15f90af3baed48c818e5b460d0e0496ceb9d8d100e54870553",
+  "square_ranks": {
+    "1": 1,
+    "2": 7,
+    "3": 23,
+    "4": 47,
+    "5": 93,
+    "6": 153,
+    "7": 245,
+    "8": 329,
+    "9": 486,
+    "10": 651,
+    "11": 873,
+    "12": 1068,
+    "13": 1402,
+    "14": 1715,
+    "15": 2011,
+    "16": 2209,
+    "17": 2867,
+    "18": 3375,
+    "19": 4000,
+    "20": 4340,
+    "21": 5223,
+    "22": 5955,
+    "23": 6694,
+    "24": 7000,
+    "25": 8620,
+    "26": 9799,
+    "27": 10550,
+    "28": 10550,
+    "29": 12898,
+    "30": 13984,
+    "31": 14842,
+    "32": 15096,
+    "33": 18265,
+    "34": 20069,
+    "35": 20786,
+    "36": 20786,
+    "37": 24783,
+    "38": 27060,
+    "39": 27748,
+    "40": 27748,
+    "41": 32669,
+    "42": 35438,
+    "43": 36110,
+    "44": 36110,
+    "45": 42051,
+    "46": 45360,
+    "47": 46000,
+    "48": 46000,
+    "49": 53057,
+    "50": 56954,
+    "51": 57546,
+    "52": 57546,
+    "53": 65815,
+    "54": 70348,
+    "55": 70876,
+    "56": 70876,
+    "57": 80453,
+    "58": 85670,
+    "59": 86118,
+    "60": 86118,
+    "61": 97099,
+    "62": 100088,
+    "63": 102266,
+    "64": 103400
+  },
+  "witness": {
+    "38x38x38": {
+      "shape": [
+        38,
+        38,
+        38
+      ],
+      "rank": 27060,
+      "rule": "split",
+      "axis": 0,
+      "children": [
+        "2x38x38",
+        "36x38x38"
+      ]
+    },
+    "2x38x38": {
+      "shape": [
+        2,
+        38,
+        38
+      ],
+      "rank": 2204,
+      "rule": "split",
+      "axis": 1,
+      "children": [
+        "2x19x38",
+        "2x19x38"
+      ]
+    },
+    "2x19x38": {
+      "shape": [
+        2,
+        19,
+        38
+      ],
+      "rank": 1102,
+      "rule": "split",
+      "axis": 2,
+      "children": [
+        "2x19x19",
+        "2x19x19"
+      ]
+    },
+    "2x19x19": {
+      "shape": [
+        2,
+        19,
+        19
+      ],
+      "rank": 551,
+      "rule": "seed",
+      "source": "constructed/section19/2x19x19-r551-hk71-413d3cf.json"
+    },
+    "36x38x38": {
+      "shape": [
+        36,
+        38,
+        38
+      ],
+      "rank": 24856,
+      "rule": "split",
+      "axis": 1,
+      "children": [
+        "2x36x38",
+        "36x36x38"
+      ]
+    },
+    "2x36x38": {
+      "shape": [
+        2,
+        36,
+        38
+      ],
+      "rank": 2090,
+      "rule": "split",
+      "axis": 1,
+      "children": [
+        "2x17x38",
+        "2x19x38"
+      ]
+    },
+    "2x17x38": {
+      "shape": [
+        2,
+        17,
+        38
+      ],
+      "rank": 988,
+      "rule": "split",
+      "axis": 2,
+      "children": [
+        "2x17x17",
+        "2x17x21"
+      ]
+    },
+    "2x17x17": {
+      "shape": [
+        2,
+        17,
+        17
+      ],
+      "rank": 442,
+      "rule": "seed",
+      "source": "constructed/section17/2x17x17-r442-hk71-186caa3.json"
+    },
+    "2x17x21": {
+      "shape": [
+        2,
+        17,
+        21
+      ],
+      "rank": 546,
+      "rule": "seed",
+      "source": "constructed/section21/2x17x21-r546-hk71-67123c2.json"
+    },
+    "36x36x38": {
+      "shape": [
+        36,
+        36,
+        38
+      ],
+      "rank": 22766,
+      "rule": "split",
+      "axis": 2,
+      "children": [
+        "2x36x36",
+        "36x36x36"
+      ]
+    },
+    "2x36x36": {
+      "shape": [
+        2,
+        36,
+        36
+      ],
+      "rank": 1980,
+      "rule": "split",
+      "axis": 1,
+      "children": [
+        "2x18x36",
+        "2x18x36"
+      ]
+    },
+    "2x18x36": {
+      "shape": [
+        2,
+        18,
+        36
+      ],
+      "rank": 990,
+      "rule": "split",
+      "axis": 2,
+      "children": [
+        "2x18x18",
+        "2x18x18"
+      ]
+    },
+    "2x18x18": {
+      "shape": [
+        2,
+        18,
+        18
+      ],
+      "rank": 495,
+      "rule": "seed",
+      "source": "constructed/section18/2x18x18-r495-hk71-29cb65b.json"
+    },
+    "36x36x36": {
+      "shape": [
+        36,
+        36,
+        36
+      ],
+      "rank": 20786,
+      "rule": "seed",
+      "source": "Schwartz-Zwecher cost; mod-2 diagonal specialization"
+    },
+    "42x42x42": {
+      "shape": [
+        42,
+        42,
+        42
+      ],
+      "rank": 35438,
+      "rule": "split",
+      "axis": 0,
+      "children": [
+        "2x42x42",
+        "40x42x42"
+      ]
+    },
+    "2x42x42": {
+      "shape": [
+        2,
+        42,
+        42
+      ],
+      "rank": 2688,
+      "rule": "split",
+      "axis": 1,
+      "children": [
+        "2x21x42",
+        "2x21x42"
+      ]
+    },
+    "2x21x42": {
+      "shape": [
+        2,
+        21,
+        42
+      ],
+      "rank": 1344,
+      "rule": "split",
+      "axis": 2,
+      "children": [
+        "2x21x21",
+        "2x21x21"
+      ]
+    },
+    "2x21x21": {
+      "shape": [
+        2,
+        21,
+        21
+      ],
+      "rank": 672,
+      "rule": "seed",
+      "source": "constructed/section21/2x21x21-r672-hk71-acb30c7.json"
+    },
+    "40x42x42": {
+      "shape": [
+        40,
+        42,
+        42
+      ],
+      "rank": 32750,
+      "rule": "split",
+      "axis": 1,
+      "children": [
+        "2x40x42",
+        "40x40x42"
+      ]
+    },
+    "2x40x42": {
+      "shape": [
+        2,
+        40,
+        42
+      ],
+      "rank": 2562,
+      "rule": "split",
+      "axis": 1,
+      "children": [
+        "2x19x42",
+        "2x21x42"
+      ]
+    },
+    "2x19x42": {
+      "shape": [
+        2,
+        19,
+        42
+      ],
+      "rank": 1218,
+      "rule": "split",
+      "axis": 2,
+      "children": [
+        "2x19x19",
+        "2x19x23"
+      ]
+    },
+    "2x19x23": {
+      "shape": [
+        2,
+        19,
+        23
+      ],
+      "rank": 667,
+      "rule": "seed",
+      "source": "constructed/section23/2x19x23-r667-hk71-05bad31.json"
+    },
+    "40x40x42": {
+      "shape": [
+        40,
+        40,
+        42
+      ],
+      "rank": 30188,
+      "rule": "split",
+      "axis": 2,
+      "children": [
+        "2x40x40",
+        "40x40x40"
+      ]
+    },
+    "2x40x40": {
+      "shape": [
+        2,
+        40,
+        40
+      ],
+      "rank": 2440,
+      "rule": "split",
+      "axis": 1,
+      "children": [
+        "2x20x40",
+        "2x20x40"
+      ]
+    },
+    "2x20x40": {
+      "shape": [
+        2,
+        20,
+        40
+      ],
+      "rank": 1220,
+      "rule": "split",
+      "axis": 2,
+      "children": [
+        "2x20x20",
+        "2x20x20"
+      ]
+    },
+    "2x20x20": {
+      "shape": [
+        2,
+        20,
+        20
+      ],
+      "rank": 610,
+      "rule": "seed",
+      "source": "constructed/section20/2x20x20-r610-hk71-d0073e5.json"
+    },
+    "40x40x40": {
+      "shape": [
+        40,
+        40,
+        40
+      ],
+      "rank": 27748,
+      "rule": "seed",
+      "source": "Schwartz-Zwecher cost; mod-2 diagonal specialization"
+    },
+    "44x44x44": {
+      "shape": [
+        44,
+        44,
+        44
+      ],
+      "rank": 36110,
+      "rule": "seed",
+      "source": "Schwartz-Zwecher cost; mod-2 diagonal specialization"
+    },
+    "60x60x60": {
+      "shape": [
+        60,
+        60,
+        60
+      ],
+      "rank": 86118,
+      "rule": "seed",
+      "source": "Schwartz-Zwecher cost; mod-2 diagonal specialization"
+    },
+    "61x61x61": {
+      "shape": [
+        61,
+        61,
+        61
+      ],
+      "rank": 97099,
+      "rule": "seed",
+      "source": "public comparison node 9772"
+    },
+    "62x62x62": {
+      "shape": [
+        62,
+        62,
+        62
+      ],
+      "rank": 100088,
+      "rule": "seed",
+      "source": "public comparison node 9777"
+    },
+    "63x63x63": {
+      "shape": [
+        63,
+        63,
+        63
+      ],
+      "rank": 102266,
+      "rule": "seed",
+      "source": "public comparison node 9780"
+    },
+    "64x64x64": {
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "rank": 103400,
+      "rule": "seed",
+      "source": "Schwartz-Zwecher cost; mod-2 diagonal specialization"
+    }
+  }
+}

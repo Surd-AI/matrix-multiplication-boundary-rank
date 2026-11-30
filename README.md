@@ -6,6 +6,24 @@
 
 Take a pair of 3-by-3 matrices and keep the product of their top-left 2-by-2 blocks. The remaining bilinear map has 19 coordinate monomials. Its exact rank is **17**. Delete the bottom-right corner monomial as well and its exact rank rises to **18**. The paper determines when this happens for every rectangular shape over every field.
 
+## Run the multiplication
+
+Start with the [worked 3-by-3 example](artifacts/tutorial/README.md). It lists every product of two linear forms, its signed output destinations and a complete numerical trace. Replace the inputs with your own matrices and run:
+
+~~~sh
+python artifacts/tutorial/multiply.py --input artifacts/tutorial/input.json
+~~~
+
+| What to inspect or run | Materials |
+|---|---|
+| Ordinary, hollow, rectangular and weighted boundaries | [Worked example and generalization](artifacts/tutorial/README.md) · [Weighted input](examples/weighted.json) · [Export and verify factors](src/weighted_check.py) |
+| Binary full squares at sides 15 through 969 listed below | [Binary factors, compositions and replay guide](artifacts/binary/README.md) |
+| Rational full product at side 433 | [Exact factors, custom-input evaluator and offline modular replay](artifacts/rational433/README.md) |
+| Side 3,645 in three coefficient domains, rational side 14,406 and integer side 192,080 | [Large constructions, product counts and verification](artifacts/large/README.md) |
+| Data underlying all 19 comparison rows | [Audit all rows](artifacts/comparisons/README.md) · [Machine-readable counts](artifacts/comparisons/counts.json) · [Chart](artifacts/comparisons/savings.png) · [Plot source](artifacts/comparisons/plot.py) |
+| Finite exponent thresholds | [Search and certificate generation](exponent/README.md) · [Independent replay](exponent/eighth/replay_paths.py) |
+| Rank-22 companion algebra | [Lean modules, hypotheses and archived reports](lean/README.md) |
+
 ## The result
 
 Embed the tensor for an $a$-by-$b$ matrix times a $b$-by-$c$ matrix in the tensor obtained by adjoining one index to each of the three index sets. Let $S$ be the difference. Its exact tensor rank is
@@ -21,6 +39,8 @@ The weighted theorem replaces the three edge pairings by arbitrary matrices of r
 ## Verified multiplication counts for full square products
 
 Each row counts scalar products of linear forms for two arbitrary square inputs of the indicated side. At side 433 over the rationals, the construction saves **431 products** against Tilloy's explicit catalogue entry. The other rows compare constructions under the specified rules. These finite comparisons establish upper bounds. Global priority, the minimum rank of each full product, and wall-clock speed remain open in this comparison.
+
+![Percentage reduction in scalar multiplication counts for 19 same-domain comparisons](artifacts/comparisons/savings.png)
 
 ### Binary field
 
@@ -83,13 +103,13 @@ The **lower bound** concerns the resources of a restricted construction. For a t
 
 A companion investigation into rank-22 candidates for 3-by-3 multiplication produced an explicit polynomial implication. For every rational vector $x$ of length nine, vanishing of the 18 projected coordinates $q(x)$ forces all 24 quotient coordinates $z(x)$ to vanish. Lean checks six quartic identities and the remaining coordinate identities. The archived compilation used Lean 4.30.0 and the mathlib revision pinned in the build file. The boundary theorem in the paper has a mathematical proof, and the exponent thresholds above have a Python arithmetic replay. The Lean certificate covers the polynomial implication in the companion investigation. [Proof](lean/BaseSquare.lean) · [Coordinate definitions](lean/SplitSquareData.lean) · [Compiler and axiom report](lean/base-square-verification.txt)
 
-To build the two modules with Lean and Lake installed:
+The [module index](lean/README.md) lists the rest of the rank-22 companion investigation and matching archived compiler reports. To build the displayed base-locus result with Lean and Lake installed:
 
 ~~~sh
 cd lean
 lake update
 lake exe cache get
-lake build
+lake build BaseSquare
 ~~~
 
 ## Verify the construction
@@ -112,11 +132,11 @@ Each output term contains three sparse factors in left-input, right-input, outpu
 
 ### Optional full product at side 433
 
-To reproduce the application in Section 7, install NumPy and threadpoolctl and run the optional verifier from the repository root. It fetches five files from a pinned catalogue revision and checks their SHA-256 hashes. An offline copy can be supplied with `--objects DIRECTORY`.
+To reproduce the application in Section 7, install NumPy and threadpoolctl and run the optional verifier from the repository root. It reads the five bundled files from a pinned catalogue revision and checks their SHA-256 hashes. Use `--fetch` to compare the online upstream data or `--objects DIRECTORY` to supply an external copy.
 
 ```sh
 python -m pip install numpy threadpoolctl
-python scripts/verify433.py --fetch
+python scripts/verify433.py
 ```
 
 The verifier runs all 20,225,865 products on one input pair modulo 1009 and one modulo 10007. In each run all 187,489 outputs agree with a conventional modular product. The [replay manifest](examples/433.json) records the exact inputs' seeds, coefficient sources and expected output hashes.

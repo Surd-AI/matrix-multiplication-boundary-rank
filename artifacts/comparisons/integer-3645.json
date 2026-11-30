@@ -1,0 +1,43 @@
+{
+  "outer_subset_cases": 16384,
+  "original_polynomial_full_fine_cost": 9335622,
+  "all_optimal_9_slot_indices": [
+    [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    [
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  ],
+  "fine_source_nodes": 10077696,
+  "integer_embed_122_omit": [
+    0,
+    25,
+    50
+  ],
+  "charged_fine_full_cost": 9245310,
+  "fine_active_bitvector_sha256": "51155dec07ef1bc0818e8a06bcb95419357c2898cd6a75987bb5e8aacd8ba88b",
+  "integer_tail_singleton_122": 773668,
+  "rank_tail_9": 909908720,
+  "signed_big_saving": 784744,
+  "full_packets": 6,
+  "fine_packets": 98,
+  "fine_singletons": 5,
+  "rank_integer": 6807736060
+}

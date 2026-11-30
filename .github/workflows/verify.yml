@@ -14,4 +14,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python scripts/verify.py
+      - run: python artifacts/tutorial/verify_tutorial.py
+      - run: python artifacts/comparisons/verify.py
+      - run: python scripts/package.py --out ../release
       - run: test -z "$(git status --porcelain --untracked-files=all)"

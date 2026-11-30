@@ -1,0 +1,37 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib source commit c5ea00351c28e24afc9f0f84379aa41082b1188f
+
+SimpleSliceSupport.lean SHA256 3A7B661566980CB164E431BAA897CE82C6C7F9F1D317084D4AC797F5E46D65A5
+lake env lean -o .lake/build/lib/lean/SimpleSliceSupport.olean SimpleSliceSupport.lean
+Exit code 0
+'Rank22.SimpleSliceSupport.center_product_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SimpleSliceSupport.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SimpleSliceSupport.card_le_of_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SimpleSliceSupport.support_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RectangularCut.lean SHA256 D73DF38A9FC367371FB633FBA264CB1F16EA6F88FA75B7110C7847B1C3D08EA0
+lake env lean -o .lake/build/lib/lean/RectangularCut.olean RectangularCut.lean
+Exit code 0
+'Rank22.RectangularCut.length_ge_image_add_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.length_ge_image_add_block_dims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.rect_rank_le_pair_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.row_rank_ge_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.length_ge_of_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.length_ge22_of_four_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.length_ge22_of_three_nonpermutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.length_ge23_of_five_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RectangularCutAtoms.lean SHA256 6F21B43945B4EA83E6B86D735971949D7DD74599975C851AB5EF387797D66F36
+lake env lean -o .lake/build/lib/lean/RectangularCutAtoms.olean RectangularCutAtoms.lean
+Exit code 0
+'Rank22.RectangularCut.atoms_ge_rect_add_outside_dims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.atoms_ge_rect_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.atoms_ge22_of_four_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.atoms_ge22_of_three_nonpermutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.atoms_ge23_of_five_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.inCell_dim_ge_three_of_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.atoms_ge22_of_four_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RectangularCut.atoms_ge22_of_three_nonpermutation_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rank22.RectangularCut.atoms_ge23_of_five_simple' depends on axioms: [propext, Classical.choice, Quot.sound]

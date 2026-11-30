@@ -1,13 +1,8 @@
 """Replay the optional complete 433-square example on two fixed modular inputs.
 
-Install NumPy and threadpoolctl, then run from the repository root:
-    python scripts/verify433.py --fetch
-
-The online run reads five hash-checked data files from a pinned GitHub commit.
-No third-party code is executed. To run offline, copy schemes/{432,433}.json
-and the three required .gz objects into one folder, keeping their basenames,
-and run with --objects FOLDER. The expected filenames and hashes are given
-in examples/433.json. The repository itself contains no upstream factors.
+Install NumPy and threadpoolctl, then run python scripts/verify433.py.
+The default uses the bundled, hash-checked rational leaf factors. Use --fetch
+to retrieve them from the pinned catalogue or --objects to supply your own copy.
 
 This evaluates every product in the rational construction at two primes.
 Each trial checks one matrix pair, not every rational tensor coefficient.
@@ -99,13 +94,10 @@ def compare(actual, expected, label, np):
         raise ValueError(f"{label}[{i},{j}]: computed {actual[i,j]}, expected {expected[i,j]}")
 
 
-def evaluate(spec, trial, leaves, np):
-    p, seed = trial["prime"], trial["pcg64_seed"]
+def multiply(spec, a, b, p, leaves, np):
     outer_rank, inner_rank = spec["leaf_ranks"]
     if max(outer_rank, inner_rank, 576)*(p-1)**2 >= 2**53:
         raise ValueError("positive integer dot products may exceed exact binary64 precision")
-    rng = np.random.Generator(np.random.PCG64(seed))
-    a, b = rng.integers(0, p, (2, 433, 433), dtype=np.int64)
     def as_blocks(matrix):
         return matrix[:432,:432].reshape(18,24,18,24).transpose(0,2,1,3).reshape(324,576)
 
@@ -137,6 +129,14 @@ def evaluate(spec, trial, leaves, np):
             flat[i] += product_value*v
     result = out % p
     compare(result, (a @ b) % p, "full", np)
+    return result
+
+
+def evaluate(spec, trial, leaves, np):
+    p, seed = trial["prime"], trial["pcg64_seed"]
+    rng = np.random.Generator(np.random.PCG64(seed))
+    a, b = rng.integers(0, p, (2, 433, 433), dtype=np.int64)
+    result = multiply(spec, a, b, p, leaves, np)
     digest = hashlib.sha256(result.astype("<i8").tobytes(order="C")).hexdigest()
     if result.size != trial["outputs"] or digest != trial["output_sha256"]:
         raise ValueError("archived output digest mismatch")
@@ -145,7 +145,7 @@ def evaluate(spec, trial, leaves, np):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    source = parser.add_mutually_exclusive_group(required=True)
+    source = parser.add_mutually_exclusive_group()
     source.add_argument("--fetch", action="store_true", help="fetch pinned public data into memory")
     source.add_argument("--objects", type=Path, help="read the five upstream files from a local folder")
     args = parser.parse_args()
@@ -156,7 +156,8 @@ def main():
         parser.exit(2, "This optional example requires NumPy and threadpoolctl. "
                        "Install them with 'python -m pip install numpy threadpoolctl'.\n")
     spec = json.loads((ROOT / "examples" / "433.json").read_text(encoding="utf-8"))
-    leaves = load_factors(spec, args.objects, np)
+    folder = None if args.fetch else (args.objects or ROOT / "artifacts/rational433/objects")
+    leaves = load_factors(spec, folder, np)
     with threadpool_limits(limits=4, user_api="blas"):
         for trial in spec["trials"]:
             evaluate(spec, trial, leaves, np)

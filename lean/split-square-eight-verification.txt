@@ -1,0 +1,10 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib source commit c5ea00351c28e24afc9f0f84379aa41082b1188f
+SplitSquareEight.lean SHA256 C1BE381269399428FC3739735FCDA63B1E6DDDBA68B4D05806E36606CC3744EE
+split-square-eight-relaxed.json SHA256 131EA4B69D18A34A0CC428A4939A47D608B80ECC046A710B6735842A33CE6D8D
+SplitSquareLength.lean SHA256 3C6C3624DE7BF759A022BDE8A7F11569EB8DD9B7794EEF4BD443B84EA34484EF
+lean --root=<rank22 lean directory> -o <staging directory>/SplitSquareEight.olean <rank22 lean directory>/SplitSquareEight.lean
+Exit code 0
+'Rank22.SplitSquareEight.coefficient_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareEight.eight_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareEight.exact_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib source commit c5ea00351c28e24afc9f0f84379aa41082b1188f
+SmirnovPair.lean SHA256 D11CADEFA877627525261EB329056B3D7E68C83828BF9FD75A5BBD64CF99C423
+lake env lean -o .lake/build/lib/lean/SmirnovPair.olean SmirnovPair.lean
+Exit code 0
+'Rank22.SmirnovPair.quotient_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SmirnovPair.length_ge_29_of_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SmirnovPair.length_ge_29_preserving_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Published Smirnov formula archive revision: 132358be7a6ab57c83dd5ce70ece460bd1ec5dfa
+smirnov333-20-182-approx SHA256 84a98bae84581853adfdbf0c1900331b812cb711b4211779ca09e91939d207bf
+Independent Python replay matched both Lean tables on all 360 first-two-factor positions.
+All 20 pivots, 190 above-diagonal zeros, and the last pivot orientation matched.
+The published border identity was checked across all 729 ordered positions.

@@ -1,0 +1,17 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib source commit c5ea00351c28e24afc9f0f84379aa41082b1188f
+ReflectionSkew.lean SHA256 F77CF652BE82AC1F04C97E1082FED3CD90913DCB5C87FF8BC17AB383B31BD4C8
+SplitInnerSkew.lean SHA256 4595215AB6093D1EADC8C676CB3646CD689BB545568993FFEB58CE53F07232DC
+SplitInnerSkewLower.lean SHA256 82060B311FBE913C83D459E5D41716D2930BE4B944B599DFA6A5E1BBF0B0C00F
+lake env lean -o .lake/build/lib/lean/ReflectionSkew.olean ReflectionSkew.lean
+Exit code 0
+'Rank22.ReflectionSkew.eight_wedge_formula' depends on axioms: [propext]
+lake env lean -o .lake/build/lib/lean/SplitInnerSkew.olean SplitInnerSkew.lean
+Exit code 0
+'Rank22.SplitInnerSkew.fourteen_ordinary_product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitInnerSkew.fourteen_ordinary_product_formula_of_two_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+lake env lean -o .lake/build/lib/lean/SplitInnerSkewLower.olean SplitInnerSkewLower.lean
+Exit code 0
+'Rank22.SplitInnerSkew.antisymmetric_length_ge_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]

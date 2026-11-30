@@ -1,0 +1,56 @@
+[
+  {
+    "path": "closure/26x26x26_r8051.npz",
+    "url": "https://raw.githubusercontent.com/khoruzhii/lita/472a79fbc8248423a97bebb3aacbc89e769b9b3e/schemes/26x26x26_r8051.npz",
+    "mode": "raw",
+    "sha256": "4ebca583be2528126d2e11fd24173d9763d78b59357c61aa59d113174847a289"
+  },
+  {
+    "path": "closure/28x28x28_r9846.npz",
+    "url": "https://raw.githubusercontent.com/khoruzhii/lita/472a79fbc8248423a97bebb3aacbc89e769b9b3e/schemes/28x28x28_r9846.npz",
+    "mode": "raw",
+    "sha256": "a5c85e0ff953ccfd073b0911eedf0dba9216b0c63ccd16556bc60978f53cc5d9"
+  },
+  {
+    "path": "library/lita_lita.py",
+    "url": "https://raw.githubusercontent.com/khoruzhii/lita/472a79fbc8248423a97bebb3aacbc89e769b9b3e/scripts/lita.py",
+    "mode": "raw",
+    "sha256": "8037cafed732c5564c94fd2f39cc2fb161f5befa4f9b24ee9ea570ddbd2116ed"
+  },
+  {
+    "path": "closure/f2flags/leaves/5x5x5_m93_c843_ZT.json.gz",
+    "url": "https://raw.githubusercontent.com/dronperminov/FastMatrixMultiplication/f70078cd9d1674cbc9c27e71011d4d6dff771d40/schemes/results/naive_addition_reduced_ZT/5x5x5_m93_c843_ZT.json",
+    "mode": "gzip",
+    "sha256": "0e478a4f0ceb99998e0e7b7c48e37932d868b3dcac958993c9de79a4bafbb915"
+  },
+  {
+    "path": "search/field_baselines/leaves/6x6x6-r153-perminov_cr655_fv329_cn2182_ZT_reduced-e288332.json.gz",
+    "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section6/6x6x6-r153-perminov_cr655_fv329_cn2182_ZT_reduced-e288332.json",
+    "mode": "gzip",
+    "sha256": "f41bb8859bb27786eb37149206a55694325e1bd754bd7c00cde0a5d9cc78212b"
+  },
+  {
+    "path": "search/sixth_bounds/ex105.txt",
+    "url": "https://arxiv.org/src/2610.26563v2",
+    "mode": "tar",
+    "sha256": "5be07a72963435bf97922ac990451ee434763b7516e3c588f1743e03daeb81ff",
+    "member": "anc/constructions/ex105.txt",
+    "archive_sha256": "abd4a2af5a796960cda0be213e1b50a2fd0d790bb0636d452f2f689daa68bad1"
+  },
+  {
+    "path": "search/sixth_bounds/ex14.txt",
+    "url": "https://arxiv.org/src/2610.26563v2",
+    "mode": "tar",
+    "sha256": "35e33373f15ff7f24a6777685136bd8444611bff6f40bd13da153a30353b0756",
+    "member": "anc/constructions/ex14.txt",
+    "archive_sha256": "abd4a2af5a796960cda0be213e1b50a2fd0d790bb0636d452f2f689daa68bad1"
+  },
+  {
+    "path": "search/sixth_bounds/w4e.txt",
+    "url": "https://arxiv.org/src/2610.26563v2",
+    "mode": "tar",
+    "sha256": "c282269dfbc65f6d0076df036c2825622f92285052af501a429d92318d24a178",
+    "member": "anc/constructions/w4e.txt",
+    "archive_sha256": "abd4a2af5a796960cda0be213e1b50a2fd0d790bb0636d452f2f689daa68bad1"
+  }
+]

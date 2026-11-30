@@ -1,0 +1,17 @@
+{
+  "field": "Q",
+  "n": 3645,
+  "rank": 6625581335,
+  "coarse_gauges_verified": 93,
+  "certified_removed": 784744,
+  "removed_by_packet": [
+    130896,
+    130896,
+    259560,
+    1440,
+    130896,
+    131056
+  ],
+  "deleted_ordinary_equality_orbits_checked": 2932,
+  "full_3645_expanded": false
+}

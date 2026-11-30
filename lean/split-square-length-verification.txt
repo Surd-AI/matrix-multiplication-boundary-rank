@@ -1,0 +1,10 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib source commit c5ea00351c28e24afc9f0f84379aa41082b1188f
+SplitSquareLength.lean SHA256 3C6C3624DE7BF759A022BDE8A7F11569EB8DD9B7794EEF4BD443B84EA34484EF
+SplitSquareProjection.lean SHA256 7C9DA6C53CD0CEC7D0637B88D7E45175C7EC9FA19F3E8ECD38EEF4ABDC7EA1B4
+SplitSquareNoRay.lean SHA256 CBA54A58CFC92D5F13F779C82ACE9DAD8FBCA44313AFD4C72419D580A7085DFD
+lean --root=<rank22 lean directory> -o <temp>/SplitSquareLength.olean <rank22 lean directory>/SplitSquareLength.lean
+Exit code 0
+'Rank22.SplitSquareLength.length_ge_eight_of_z_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareLength.length_ge_eight_of_plane_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareLength.seven_pair_length_ge_twenty_two' depends on axioms: [propext, Classical.choice, Quot.sound]

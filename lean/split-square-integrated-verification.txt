@@ -1,0 +1,45 @@
+Surd AI. GPT-6.2 Astra ran the ten modules in dependency order.
+Lean 4.30.0, mathlib c5ea00351c28e24afc9f0f84379aa41082b1188f.
+SquareQuotientLine.lean SHA256 E44FD046D571DFF6918B5D78363AD5BA5A50C877B4D9E11620DEABE4045A9D89
+'Rank22.SquareQuotientLine.finrank_imageSpan_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SquareQuotientLine.target_add_imageSpan_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SquareQuotientLine.length_ge_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SquareQuotientLine.dimension_bound_and_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SquareQuotientLine.selected_in_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SquareQuotientLine.no_cover_of_annihilators' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+SplitSquareData.lean SHA256 EA138CAEFC35AC94FC1906C0B72380129C64135F4474E3DF79458AE50F63B6AF
+Exit code 0
+SplitSquareNoRayData.lean SHA256 2B658D6BD4995E9023C4A424A1CE24D10BDAE38D27C3FF13FA036886B87A01F2
+Exit code 0
+BaseSquare.lean SHA256 5B23AA4E8C5FF048A819D1EBE983D774380B7F89205CBA9D65F9A515522B6CD1
+'Rank22.BaseSquare.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.BaseSquare.base_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+SplitSquareQuartic.lean SHA256 E1779B701744CF72B39AC0816770DEFD71D8F6493168F270B0FD7340FD7F6A66
+Exit code 0
+SplitSquareCubic.lean SHA256 ECA25A79F6144E3DE56C0E15581A72B180E825C160E462B1E0D2C30405942147
+'Rank22.SplitSquareCubic.noCommonRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+SplitSquareNoRay.lean SHA256 CBA54A58CFC92D5F13F779C82ACE9DAD8FBCA44313AFD4C72419D580A7085DFD
+'Rank22.SplitSquareNoRay.noRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+SplitSquareProjection.lean SHA256 7C9DA6C53CD0CEC7D0637B88D7E45175C7EC9FA19F3E8ECD38EEF4ABDC7EA1B4
+'Rank22.SplitSquareProjection.projectForm_zForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareProjection.targetZ_eq_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareProjection.targetZ_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareProjection.planeSpan_le_zKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareProjection.targetZ_mem_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareProjection.exists_ray_of_small_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareProjection.length_ge_eight_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+SplitSquareLength.lean SHA256 3C6C3624DE7BF759A022BDE8A7F11569EB8DD9B7794EEF4BD443B84EA34484EF
+'Rank22.SplitSquareLength.length_ge_eight_of_z_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareLength.length_ge_eight_of_plane_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareLength.seven_pair_length_ge_twenty_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+SplitSquareEight.lean SHA256 C1BE381269399428FC3739735FCDA63B1E6DDDBA68B4D05806E36606CC3744EE
+'Rank22.SplitSquareEight.coefficient_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareEight.eight_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitSquareEight.exact_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0

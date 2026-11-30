@@ -1,11 +1,139 @@
-name = "boundary_rank_companion"
-defaultTargets = ["BaseSquare"]
+name = "rank22"
+defaultTargets = ["BaseSquare", "BinaryCube", "BlockPair", "BlockPairMatrix", "CommonPivot", "ComplementaryRowKernel", "CrossRankExcess", "DistributedElimination", "FivePoleChain", "FourSlice", "FourSlicePatterns", "NormalizedCommutator", "OutputFlag", "PadicLift", "PairQuotient", "PairSlabIncidence", "RayRepair", "RectangularCut", "RectangularCutAtoms", "ReflectionCross", "ReflectionSkew", "ResidentPairs", "ResiduePoint", "SevenCore", "SimpleSliceSupport", "SlabSaturation", "SmirnovPair", "SplitInnerSkew", "SplitInnerSkewLower", "SplitSquareCubic", "SplitSquareData", "SplitSquareEight", "SplitSquareLength", "SplitSquareNoRay", "SplitSquareNoRayData", "SplitSquareProjection", "SplitSquareQuartic", "SplitTwoActiveCertificateData", "SplitTwoActiveCertificates", "SplitTwoActiveElimination", "SquareQuotientLine", "SquareZeroPoint", "SymmetricTwoKoszul", "TwoPole"]
 
 [[require]]
 name = "mathlib"
-git = "https://github.com/leanprover-community/mathlib4.git"
+git = "https://github.com/leanprover-community/mathlib4"
 rev = "c5ea00351c28e24afc9f0f84379aa41082b1188f"
 
 [[lean_lib]]
+name = "TwoPole"
+
+[[lean_lib]]
+name = "PadicLift"
+
+[[lean_lib]]
+name = "CommonPivot"
+
+[[lean_lib]]
+name = "BinaryCube"
+
+[[lean_lib]]
+name = "SevenCore"
+
+[[lean_lib]]
+name = "OutputFlag"
+
+[[lean_lib]]
+name = "RayRepair"
+
+[[lean_lib]]
+name = "DistributedElimination"
+
+[[lean_lib]]
+name = "ResiduePoint"
+
+[[lean_lib]]
+name = "SquareZeroPoint"
+
+[[lean_lib]]
+name = "PairQuotient"
+
+[[lean_lib]]
+name = "SmirnovPair"
+
+[[lean_lib]]
+name = "BlockPair"
+
+[[lean_lib]]
+name = "BlockPairMatrix"
+
+[[lean_lib]]
+name = "SimpleSliceSupport"
+
+[[lean_lib]]
+name = "RectangularCut"
+
+[[lean_lib]]
+name = "RectangularCutAtoms"
+
+[[lean_lib]]
+name = "FourSlice"
+
+[[lean_lib]]
+name = "ResidentPairs"
+
+[[lean_lib]]
+name = "FourSlicePatterns"
+
+[[lean_lib]]
+name = "NormalizedCommutator"
+
+[[lean_lib]]
+name = "PairSlabIncidence"
+
+[[lean_lib]]
+name = "ComplementaryRowKernel"
+
+[[lean_lib]]
+name = "FivePoleChain"
+
+[[lean_lib]]
+name = "ReflectionSkew"
+
+[[lean_lib]]
+name = "SlabSaturation"
+
+[[lean_lib]]
+name = "SplitInnerSkew"
+
+[[lean_lib]]
+name = "SplitInnerSkewLower"
+
+[[lean_lib]]
+name = "SymmetricTwoKoszul"
+
+[[lean_lib]]
+name = "SquareQuotientLine"
+
+[[lean_lib]]
+name = "SplitSquareData"
+
+[[lean_lib]]
 name = "BaseSquare"
-roots = ["SplitSquareData", "BaseSquare"]
+
+[[lean_lib]]
+name = "SplitSquareNoRayData"
+
+[[lean_lib]]
+name = "SplitSquareQuartic"
+
+[[lean_lib]]
+name = "SplitSquareCubic"
+
+[[lean_lib]]
+name = "SplitSquareNoRay"
+
+[[lean_lib]]
+name = "SplitSquareProjection"
+
+[[lean_lib]]
+name = "SplitSquareLength"
+
+[[lean_lib]]
+name = "SplitSquareEight"
+
+[[lean_lib]]
+name = "CrossRankExcess"
+
+[[lean_lib]]
+name = "ReflectionCross"
+
+[[lean_lib]]
+name = "SplitTwoActiveCertificateData"
+
+[[lean_lib]]
+name = "SplitTwoActiveCertificates"
+
+[[lean_lib]]
+name = "SplitTwoActiveElimination"

@@ -1,0 +1,25 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib source commit c5ea00351c28e24afc9f0f84379aa41082b1188f
+
+FourSlice.lean SHA256 BEE9F253AADDF776D9CF8136584D5568BF959931C66263A43C0CF35F81E24EF2
+lake env lean -o .lake/build/lib/lean/FourSlice.olean FourSlice.lean
+Exit code 0
+'Rank22.FourSlice.or_zero_of_codim_one_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.FourSlice.four_slice_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.FourSlice.four_slice_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.FourSlice.four_output_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ResidentPairs.lean SHA256 8AE0D458E8E9ABB858568B9DE4E87D56F3ABD33625780E4FB48760604F101CF7
+lake env lean -o .lake/build/lib/lean/ResidentPairs.olean ResidentPairs.lean
+Exit code 0
+'Rank22.ResidentPairs.exists_second_leak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.ResidentPairs.cell_dim_ge_residents_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.ResidentPairs.length_ge22_of_four_resident_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FourSlicePatterns.lean SHA256 696637D818F25449D39E8C4DCC1D2E79A14D3AC1170FCDC98D8CDE94A36790C5
+lake env lean -o .lake/build/lib/lean/FourSlicePatterns.olean FourSlicePatterns.lean
+Exit code 0
+'Rank22.FourSlice.six_marks_force_three_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.FourSlice.crossing_impossible_of_two_leakage_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The complete six-output deduction and the opposite-oriented overlap dimension argument are in FOUR-SLICE-ORIENTATION.md.

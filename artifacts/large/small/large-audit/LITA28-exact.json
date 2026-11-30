@@ -1,0 +1,18 @@
+{
+  "n": 28,
+  "rank": 9846,
+  "coordinate_difference": true,
+  "denominator": 3211591680,
+  "bound_absolute_partial_sum": 378757972992960,
+  "bound_absolute_residual": 378783665726400,
+  "untransformed_contributions": 799531595304,
+  "integer_contributions": 2664690936,
+  "source": "28x28x28_r9846.npz",
+  "sha256": "a5c85e0ff953ccfd073b0911eedf0dba9216b0c63ccd16556bc60978f53cc5d9",
+  "exact_rational_identity": true,
+  "method": "Every rational coefficient after invertible basis change and a common integer scaling",
+  "coefficient_count": 481890304,
+  "elapsed_seconds": 3.734,
+  "checker": "VERIFIED n=28 rank=9846 coefficients=481890304 milliseconds=1536",
+  "single_coefficient_negative_control": "Nonzero residual at (0,0,783) = 56242176"
+}

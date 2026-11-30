@@ -1,0 +1,15 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib source commit c5ea00351c28e24afc9f0f84379aa41082b1188f
+NormalizedCommutator.lean SHA256 1C9CA92C55B4EFB1839860864E3C0357D92588F00886E3BC92614B9F959A99CD
+lake env lean -o .lake/build/lib/lean/NormalizedCommutator.olean NormalizedCommutator.lean
+Exit code 0
+'Rank22.NormalizedCommutator.finrank_range_commutator_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.NormalizedCommutator.matrix_rank_commutator_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.NormalizedCommutator.matrix_rank_diagonal_commutator_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Independent exact control n=2, q=3:
+U=[[1,0,1],[0,1,1]], V=[[0,-1],[-1,0],[1,1]].
+U*V=I, D1=diag(1,0,0), D2=diag(0,1,0).
+The normalized commutator is diag(1,-1) of rank two.

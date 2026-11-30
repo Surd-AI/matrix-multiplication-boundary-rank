@@ -1,0 +1,16 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib source commit c5ea00351c28e24afc9f0f84379aa41082b1188f
+
+BlockPair.lean SHA256 CA25E577955A0AE60517D779A3F438ABC859CBF0A215FBC9949D55173466251A
+lake env lean -o .lake/build/lib/lean/BlockPair.olean BlockPair.lean
+Exit code 0
+'Rank22.BlockPair.finrank_le_three_of_projected_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.BlockPair.finrank_add_four_of_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BlockPairMatrix.lean SHA256 37B995DC2B29505BE847FAC099BA374C4090AF5AA1310B5ADFDD714EB1FFEB2B
+lake env lean -o .lake/build/lib/lean/BlockPairMatrix.olean BlockPairMatrix.lean
+Exit code 0
+'Rank22.BlockPair.local_finrank_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.BlockPair.local_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.BlockPair.equal_of_sub_rankOne_eq_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.BlockPair.block_span_ge' depends on axioms: [propext, Classical.choice, Quot.sound]

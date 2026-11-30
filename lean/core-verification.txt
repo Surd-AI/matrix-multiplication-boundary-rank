@@ -1,0 +1,16 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib commit: c5ea00351c28e24afc9f0f84379aa41082b1188f
+SHA-256 0ab4aa6a86d32d34c3ab33e6bf7b13f6237fd0fd82a3368c61a9a1a225392920 TwoPole.lean
+SHA-256 c28fd9633e8dcb37ae2035f0e2ebf1d46c223a4ce54175f7301d1391581bed02 PadicLift.lean
+'Rank22.lifted_decomposition_ge23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.remaining_term_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.secant_identity' depends on axioms: [propext, Quot.sound]
+'Rank22.normalized_two_poles_ge22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.scaled_lowest_not_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.rational_integral_ge23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.rational_odd_denominators_ge23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.mem_twoIntegral_iff_odd_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.rational_remaining_term_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.dyadic_normalized_two_poles_ge22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.dyadic_scaled_lowest_not_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Both Lean invocations exited 0.

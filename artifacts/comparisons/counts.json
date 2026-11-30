@@ -1,0 +1,173 @@
+[
+  {
+    "domain": "F2",
+    "side": 15,
+    "baseline": 2011,
+    "products": 2007,
+    "saved": 4,
+    "comparison": "Public composition",
+    "verification": "All coefficients"
+  },
+  {
+    "domain": "F2",
+    "side": 37,
+    "baseline": 24783,
+    "products": 22381,
+    "saved": 2402,
+    "comparison": "Public composition",
+    "verification": "All coefficients"
+  },
+  {
+    "domain": "F2",
+    "side": 38,
+    "baseline": 25574,
+    "products": 23465,
+    "saved": 2109,
+    "comparison": "DIS crop",
+    "verification": "All coefficients"
+  },
+  {
+    "domain": "F2",
+    "side": 41,
+    "baseline": 32669,
+    "products": 29721,
+    "saved": 2948,
+    "comparison": "Public composition",
+    "verification": "All coefficients"
+  },
+  {
+    "domain": "F2",
+    "side": 42,
+    "baseline": 33586,
+    "products": 31003,
+    "saved": 2583,
+    "comparison": "DIS crop",
+    "verification": "All coefficients"
+  },
+  {
+    "domain": "F2",
+    "side": 44,
+    "baseline": 36110,
+    "products": 35860,
+    "saved": 250,
+    "comparison": "Public composition",
+    "verification": "All coefficients"
+  },
+  {
+    "domain": "F2",
+    "side": 45,
+    "baseline": 42051,
+    "products": 38501,
+    "saved": 3550,
+    "comparison": "Public composition",
+    "verification": "All coefficients"
+  },
+  {
+    "domain": "F2",
+    "side": 60,
+    "baseline": 86118,
+    "products": 85780,
+    "saved": 338,
+    "comparison": "Public composition",
+    "verification": "All coefficients"
+  },
+  {
+    "domain": "F2",
+    "side": 61,
+    "baseline": 97099,
+    "products": 90581,
+    "saved": 6518,
+    "comparison": "Public composition",
+    "verification": "All coefficients"
+  },
+  {
+    "domain": "F2",
+    "side": 62,
+    "baseline": 100088,
+    "products": 93093,
+    "saved": 6995,
+    "comparison": "Public composition",
+    "verification": "All coefficients"
+  },
+  {
+    "domain": "F2",
+    "side": 63,
+    "baseline": 102266,
+    "products": 99232,
+    "saved": 3034,
+    "comparison": "Public composition",
+    "verification": "All coefficients"
+  },
+  {
+    "domain": "F2",
+    "side": 243,
+    "baseline": 4481790,
+    "products": 4218855,
+    "saved": 262935,
+    "comparison": "Public composition",
+    "verification": "Composition"
+  },
+  {
+    "domain": "F2",
+    "side": 969,
+    "baseline": 206907392,
+    "products": 196828517,
+    "saved": 10078875,
+    "comparison": "Public composition",
+    "verification": "Composition"
+  },
+  {
+    "domain": "F2",
+    "side": 3645,
+    "baseline": 7763236000,
+    "products": 6688787345,
+    "saved": 1074448655,
+    "comparison": "Public composition",
+    "verification": "Composition"
+  },
+  {
+    "domain": "Q",
+    "side": 433,
+    "baseline": 20226296,
+    "products": 20225865,
+    "saved": 431,
+    "comparison": "Tilloy catalogue entry",
+    "verification": "Construction and two modular runs"
+  },
+  {
+    "domain": "Q",
+    "side": 3645,
+    "baseline": 6727760538,
+    "products": 6625581335,
+    "saved": 102179203,
+    "comparison": "Public packet composition",
+    "verification": "Composition"
+  },
+  {
+    "domain": "Q",
+    "side": 14406,
+    "baseline": 277076124105,
+    "products": 270104886837,
+    "saved": 6971237268,
+    "comparison": "Public 38-slot composition",
+    "verification": "Composition and factor checks"
+  },
+  {
+    "domain": "Z",
+    "side": 3645,
+    "baseline": 6826275061,
+    "products": 6807736060,
+    "saved": 18539001,
+    "comparison": "Earlier Surd AI allocation",
+    "verification": "Composition"
+  },
+  {
+    "domain": "Z",
+    "side": 192080,
+    "baseline": 275369783203125,
+    "products": 272791353326325,
+    "saved": 2578429876800,
+    "comparison": "Original correction on the same 93 slots",
+    "verification": "Composition and coefficient probes"
+  }
+]

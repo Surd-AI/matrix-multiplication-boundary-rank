@@ -1,0 +1,5 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+SHA256 F77CF652BE82AC1F04C97E1082FED3CD90913DCB5C87FF8BC17AB383B31BD4C8
+lake env lean ReflectionSkew.lean
+Exit 0
+'Rank22.ReflectionSkew.eight_wedge_formula' depends on axioms: [propext]

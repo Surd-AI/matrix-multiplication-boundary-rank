@@ -1,0 +1,49 @@
+{
+  "components": {
+    "outer": {
+      "max_fixed_axis_nodes_bit_length": 330930,
+      "max_laurent_nodes_bit_length": 330949,
+      "terminal_length_bit_length": 4368,
+      "homogeneous_taylor": false
+    },
+    "input": {
+      "max_fixed_axis_nodes_bit_length": 27312,
+      "max_laurent_nodes_bit_length": 27327,
+      "terminal_length_bit_length": 1230,
+      "homogeneous_taylor": false
+    },
+    "output": {
+      "max_fixed_axis_nodes_bit_length": 24718,
+      "max_laurent_nodes_bit_length": 24732,
+      "terminal_length_bit_length": 859,
+      "homogeneous_taylor": false
+    },
+    "shared_2.280_strassen_child": {
+      "max_fixed_axis_nodes_bit_length": 1540,
+      "max_laurent_nodes_bit_length": 0,
+      "terminal_length_bit_length": 524,
+      "homogeneous_taylor": true
+    },
+    "gap_2371": {
+      "max_fixed_axis_nodes_bit_length": 122,
+      "max_laurent_nodes_bit_length": 143,
+      "terminal_length_bit_length": 62,
+      "homogeneous_taylor": false
+    },
+    "gap_2321": {
+      "max_fixed_axis_nodes_bit_length": 248,
+      "max_laurent_nodes_bit_length": 272,
+      "terminal_length_bit_length": 162,
+      "homogeneous_taylor": false
+    }
+  },
+  "common_degree_for_singleton": 330949,
+  "degree_for_extended_bulk_j": "330949+2*j",
+  "singleton_log2_descent_upper": 38,
+  "all_n_first_log2_descent_upper": 38,
+  "all_n_descent_growth_upper_per_step_bits": 2,
+  "singleton_margin_after_descent_lower": "360617811976610468148793/36028797018963968000",
+  "all_n_base_margin_after_descent_lower": "83414678192413626468955055661502428557959042405902176144367425216580542801145467779/783798439316321375607752970764746782558502613394433072335049258325843640320000",
+  "all_n_threshold_log2": 43969473469026,
+  "single_side_log2": 43798249790526
+}

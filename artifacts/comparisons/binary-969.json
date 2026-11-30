@@ -1,0 +1,509 @@
+{
+ "nodes": 221,
+ "roots": 119,
+ "checked_distinct_winning_rules": 35,
+ "public_leaves": {
+  "Medley-7": {
+   "shape": [
+    7,
+    7,
+    7
+   ],
+   "rank": 245,
+   "url": "https://arxiv.org/abs/2609.17533v2",
+   "verified_in": "seeds()",
+   "coefficients": 117649
+  },
+  "bud-bases/section4/3x4x4-r38-perminov_serbase_Z-0e2e6fd.json": {
+   "shape": [
+    3,
+    4,
+    4
+   ],
+   "source_shape": [
+    3,
+    4,
+    4
+   ],
+   "rank": 38,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/bud-bases/section4/3x4x4-r38-perminov_serbase_Z-0e2e6fd.json",
+   "sha256": "548b6e39d0c60e66d5bdf6268a327e90efc557ab0e8768264115ec52ecc6c0b3",
+   "coefficients": 2304
+  },
+  "constructed/section3/2x3x3-r15-hk71-d169dc7.json": {
+   "shape": [
+    2,
+    3,
+    3
+   ],
+   "source_shape": [
+    2,
+    3,
+    3
+   ],
+   "rank": 15,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/constructed/section3/2x3x3-r15-hk71-d169dc7.json",
+   "sha256": "7861d02832ebdce7c3d943fd1eff3097567b2bea87a45cfa70a94940c4dbc42d",
+   "coefficients": 324
+  },
+  "curated/section2/2x2x2-r7-solven_winograd_cousin_axflip1-cb16ec6.json": {
+   "shape": [
+    2,
+    2,
+    2
+   ],
+   "source_shape": [
+    2,
+    2,
+    2
+   ],
+   "rank": 7,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/curated/section2/2x2x2-r7-solven_winograd_cousin_axflip1-cb16ec6.json",
+   "sha256": "67ea0c33fa9679c787b4aa49a67c8ea532b5302b77ad094c8e273ba68246153c",
+   "coefficients": 64
+  },
+  "curated/section22/22x22x22-r5955-solven_strassen_2026-722e051.json": {
+   "shape": [
+    22,
+    22,
+    22
+   ],
+   "source_shape": [
+    22,
+    22,
+    22
+   ],
+   "rank": 5955,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/curated/section22/22x22x22-r5955-solven_strassen_2026-722e051.json",
+   "sha256": "20643be473d4f95c1bb12a4a2762807da9603730c065bb8180f01a0c4c929a15",
+   "coefficients": 113379904
+  },
+  "derived/section10/10x10x10-r651-derived-67d6674.json": {
+   "shape": [
+    10,
+    10,
+    10
+   ],
+   "source_shape": [
+    10,
+    10,
+    10
+   ],
+   "rank": 651,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/derived/section10/10x10x10-r651-derived-67d6674.json",
+   "sha256": "429b1a8329a593d6cc0ab33fdeb33baae21b5f6c9c429bfaaedfbbe4f097585b",
+   "coefficients": 1000000
+  },
+  "derived/section16/16x16x16-r2209-derived-d9d28d8.json": {
+   "shape": [
+    16,
+    16,
+    16
+   ],
+   "source_shape": [
+    16,
+    16,
+    16
+   ],
+   "rank": 2209,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/derived/section16/16x16x16-r2209-derived-d9d28d8.json",
+   "sha256": "f9b8594b58f149c5f7c433caf24575227ae8761bb131d3e24615691d1eb73b8f",
+   "coefficients": 16777216
+  },
+  "derived/section4/4x3x3-r29-derived-c2e4c26.json": {
+   "shape": [
+    3,
+    3,
+    4
+   ],
+   "source_shape": [
+    4,
+    3,
+    3
+   ],
+   "rank": 29,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/derived/section4/4x3x3-r29-derived-c2e4c26.json",
+   "sha256": "229269e545503b520127723353c4774403dc4d750456ecc612980a57607d7f5c",
+   "coefficients": 1296
+  },
+  "derived/section5/5x4x5-r76-derived-4f9f1a2.json": {
+   "shape": [
+    4,
+    5,
+    5
+   ],
+   "source_shape": [
+    5,
+    4,
+    5
+   ],
+   "rank": 76,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/derived/section5/5x4x5-r76-derived-4f9f1a2.json",
+   "sha256": "23669868ac5bec6a7e3eca82b589af4243bfe7748db117374eeda8bbff1deb3f",
+   "coefficients": 10000
+  },
+  "derived/section6/5x6x5-r110-derived-e14c422.json": {
+   "shape": [
+    5,
+    5,
+    6
+   ],
+   "source_shape": [
+    5,
+    6,
+    5
+   ],
+   "rank": 110,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/derived/section6/5x6x5-r110-derived-e14c422.json",
+   "sha256": "0ca795e269e024e53c55643264efdd8e33370a3e88d3f0f8890830619c5863cd",
+   "coefficients": 22500
+  },
+  "derived/section8/8x8x8-r329-derived-6ef78c1.json": {
+   "shape": [
+    8,
+    8,
+    8
+   ],
+   "source_shape": [
+    8,
+    8,
+    8
+   ],
+   "rank": 329,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/derived/section8/8x8x8-r329-derived-6ef78c1.json",
+   "sha256": "ecd53ed5f089d6f7419bad51ecb6498aa37773ab78178519504048a8a5c3516f",
+   "coefficients": 262144
+  },
+  "known/section11/11x11x11-r873-perminov_ZT-b96c06e.json": {
+   "shape": [
+    11,
+    11,
+    11
+   ],
+   "source_shape": [
+    11,
+    11,
+    11
+   ],
+   "rank": 873,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section11/11x11x11-r873-perminov_ZT-b96c06e.json",
+   "sha256": "f5627bd2e68c6335ecb42ead8588706cf775c5b02d768bf6a5c18b101269e8dc",
+   "coefficients": 1771561
+  },
+  "known/section12/12x12x12-r1068-perminov_ZT-d1521e2.json": {
+   "shape": [
+    12,
+    12,
+    12
+   ],
+   "source_shape": [
+    12,
+    12,
+    12
+   ],
+   "rank": 1068,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section12/12x12x12-r1068-perminov_ZT-d1521e2.json",
+   "sha256": "e00bf8eef9f4f7929a93970b03d7045d67890e3f9de798c922fab7f3b653aeeb",
+   "coefficients": 2985984
+  },
+  "known/section3/3x3x3-r23-alphatensor_F2-3c9f5dd.json": {
+   "shape": [
+    3,
+    3,
+    3
+   ],
+   "source_shape": [
+    3,
+    3,
+    3
+   ],
+   "rank": 23,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section3/3x3x3-r23-alphatensor_F2-3c9f5dd.json",
+   "sha256": "93c19333889c5506c6405f59dd510f15e2c8c50421a186f78b3e19eb059c63b3",
+   "coefficients": 729
+  },
+  "known/section4/4x4x4-r47-alphatensor_F2-258e5b7.json": {
+   "shape": [
+    4,
+    4,
+    4
+   ],
+   "source_shape": [
+    4,
+    4,
+    4
+   ],
+   "rank": 47,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section4/4x4x4-r47-alphatensor_F2-258e5b7.json",
+   "sha256": "65724d9a6faa74454621c9cab76a8e34685e8ce29c7f0000250b93bb79b70acd",
+   "coefficients": 4096
+  },
+  "known/section5/4x4x5-r60-flips_mod2-e7a8ee8.json": {
+   "shape": [
+    4,
+    4,
+    5
+   ],
+   "source_shape": [
+    4,
+    4,
+    5
+   ],
+   "rank": 60,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section5/4x4x5-r60-flips_mod2-e7a8ee8.json",
+   "sha256": "6cf3c9000418cf1d415713a25953f07e29e810877bf7be04c7d284080268bbe1",
+   "coefficients": 6400
+  },
+  "known/section5/5x5x5-r93-perminov_c843_ZT-4575c09.json": {
+   "shape": [
+    5,
+    5,
+    5
+   ],
+   "source_shape": [
+    5,
+    5,
+    5
+   ],
+   "rank": 93,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section5/5x5x5-r93-perminov_c843_ZT-4575c09.json",
+   "sha256": "301a4936450ff0673d9236788f0229e95f674fc2c85ff1609d60577dc25ad757",
+   "coefficients": 15625
+  },
+  "known/section6/5x6x6-r130-perminov_c1697_ZT-3cbf9f3.json": {
+   "shape": [
+    5,
+    6,
+    6
+   ],
+   "source_shape": [
+    5,
+    6,
+    6
+   ],
+   "rank": 130,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section6/5x6x6-r130-perminov_c1697_ZT-3cbf9f3.json",
+   "sha256": "a39adee78a2774f0f0170e2d0a947fc09a203a8b4efbfed7e871430e9427d134",
+   "coefficients": 32400
+  },
+  "known/section6/6x6x6-r153-perminov_cr655_fv329_cn2182_ZT_reduced-e288332.json": {
+   "shape": [
+    6,
+    6,
+    6
+   ],
+   "source_shape": [
+    6,
+    6,
+    6
+   ],
+   "rank": 153,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section6/6x6x6-r153-perminov_cr655_fv329_cn2182_ZT_reduced-e288332.json",
+   "sha256": "f41bb8859bb27786eb37149206a55694325e1bd754bd7c00cde0a5d9cc78212b",
+   "coefficients": 46656
+  },
+  "known/section7/6x6x7-r183-perminov_ZT-ee0b97b.json": {
+   "shape": [
+    6,
+    6,
+    7
+   ],
+   "source_shape": [
+    6,
+    6,
+    7
+   ],
+   "rank": 183,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section7/6x6x7-r183-perminov_ZT-ee0b97b.json",
+   "sha256": "ee62d0b4a16be927b14bf59cec63378a4448749cb93d79f06481c6ec2e6e9616",
+   "coefficients": 63504
+  },
+  "known/section7/6x7x7-r212-perminov_ZT-6cc9b57.json": {
+   "shape": [
+    6,
+    7,
+    7
+   ],
+   "source_shape": [
+    6,
+    7,
+    7
+   ],
+   "rank": 212,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section7/6x7x7-r212-perminov_ZT-6cc9b57.json",
+   "sha256": "7769c40c64e2b132ca54c9daf503496ee71cad1490c732155c139b88634f3b3e",
+   "coefficients": 86436
+  },
+  "known/section9/9x9x9-r486-perminov_ZT-5f3a796.json": {
+   "shape": [
+    9,
+    9,
+    9
+   ],
+   "source_shape": [
+    9,
+    9,
+    9
+   ],
+   "rank": 486,
+   "orientation": "cyclic third leg",
+   "url": "https://raw.githubusercontent.com/solven-eu/matmulcatalog/4a63ff16e773b190b96f4ea067d9ffb7867e4b49/src/main/resources/schemes/known/section9/9x9x9-r486-perminov_ZT-5f3a796.json",
+   "sha256": "15fbfa73d9308993b5970d6691be11bd0ba5cdf4412b17e65ef02c102dd556fc",
+   "coefficients": 531441
+  }
+ },
+ "costs": {
+  "1": 1,
+  "2": 7,
+  "3": 23,
+  "4": 47,
+  "5": 93,
+  "6": 153,
+  "7": 245,
+  "8": 329,
+  "9": 486,
+  "10": 651,
+  "11": 873,
+  "12": 1068,
+  "13": 1402,
+  "14": 1715,
+  "15": 2011,
+  "16": 2209,
+  "17": 2867,
+  "18": 3375,
+  "19": 4000,
+  "20": 4340,
+  "21": 5223,
+  "22": 5955,
+  "23": 6694,
+  "24": 7000,
+  "25": 8620,
+  "26": 9799,
+  "27": 10550,
+  "28": 10550,
+  "29": 12898,
+  "30": 13984,
+  "31": 14842,
+  "32": 15096,
+  "60": 86118,
+  "61": 97099,
+  "62": 100088,
+  "63": 102266,
+  "64": 103400,
+  "240": 4047546,
+  "241": 4221067,
+  "242": 4363876,
+  "243": 4481974,
+  "244": 4563653,
+  "245": 4616827,
+  "246": 4654728,
+  "247": 4684668,
+  "248": 4704136,
+  "249": 4736689,
+  "250": 4765345,
+  "251": 4789555,
+  "252": 4806502,
+  "253": 4828255,
+  "254": 4843717,
+  "255": 4852834,
+  "256": 4859800,
+  "960": 190234662,
+  "961": 193002343,
+  "962": 195258352,
+  "963": 197113090,
+  "964": 198390149,
+  "965": 200663852,
+  "966": 202521198,
+  "967": 204049412,
+  "968": 205102172,
+  "969": 206907392,
+  "970": 208460909,
+  "971": 209755709,
+  "972": 210652778,
+  "973": 211901631,
+  "974": 212948635,
+  "975": 213848141,
+  "976": 214491691,
+  "977": 215401049,
+  "978": 216087531,
+  "979": 216632107,
+  "980": 216990869,
+  "981": 217616325,
+  "982": 218107342,
+  "983": 218504322,
+  "984": 218772216,
+  "985": 219254985,
+  "986": 219292300,
+  "987": 219292300,
+  "988": 219292300,
+  "989": 219292300,
+  "990": 219292300,
+  "991": 219292300,
+  "992": 219292300,
+  "993": 219292300,
+  "994": 219292300,
+  "995": 219292300,
+  "996": 219292300,
+  "997": 219292300,
+  "998": 219292300,
+  "999": 219292300,
+  "1000": 219292300,
+  "1001": 219292300,
+  "1002": 219292300,
+  "1003": 219292300,
+  "1004": 219292300,
+  "1005": 219292300,
+  "1006": 219292300,
+  "1007": 219292300,
+  "1008": 219292300,
+  "1009": 222343517,
+  "1010": 225400788,
+  "1011": 226780439,
+  "1012": 226927985,
+  "1013": 227184926,
+  "1014": 227383034,
+  "1015": 227544296,
+  "1016": 227654699,
+  "1017": 227819948,
+  "1018": 227889216,
+  "1019": 227889216,
+  "1020": 227889216,
+  "1021": 227889216,
+  "1022": 227889216,
+  "1023": 227889216,
+  "1024": 227889216
+ },
+ "outer_seeds_verified": [
+  "Tomar-KM47",
+  "Tomar-C3",
+  "Tomar-C4",
+  "Tomar-C5",
+  "DeepMind-AlphaTensor",
+  "Zaru-G47B",
+  "AlphaTensor-2",
+  "AlphaTensor-3",
+  "Lille-5",
+  "Lille-6",
+  "Medley-7"
+ ]
+}

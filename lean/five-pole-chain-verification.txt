@@ -1,0 +1,8 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+SHA256 7C1B836DB97158F847C4C32E1441DE436242527D209FA3219AADBC41AF7EF7AF
+lake env lean FivePoleChain.lean
+Exit 0
+'Rank22.FivePoleChain.chain_residue' depends on axioms: [propext, Quot.sound]
+'Rank22.FivePoleChain.double_cut_ge19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.FivePoleChain.five_chain_ge22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.FivePoleChain.repeated_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

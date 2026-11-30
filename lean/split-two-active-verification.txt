@@ -1,0 +1,24 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib source commit c5ea00351c28e24afc9f0f84379aa41082b1188f
+split-two-active-elimination.json SHA256 D0527F588C33462F4226CC15EF506E6713DBB5A6631AA0443A357F450CD95AAE
+SplitTwoActiveCertificates.lean SHA256 F103E2A72C6ED3A60E45863543E5B4A5C85DBCBE8A760F30D8D040A61A2340B0
+lean --root=<rank22 lean directory> -o <staging directory>/SplitTwoActiveCertificates.olean <rank22 lean directory>/SplitTwoActiveCertificates.lean
+Exit code 0
+'Rank22.SplitTwoActiveCertificates.evaluate_productCoeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitTwoActiveCertificates.zero_of_linear_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rank22.SplitTwoActiveCertificates.zero_of_quadratic_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rank22.SplitTwoActiveCertificates.no_cover_of_raw_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+SplitTwoActiveCertificateData.lean SHA256 9EE5B75C125C1BB77362E963D0F74875E5A9EFEE2EC51D798C18DDB787AEB0FE
+lean --root=<rank22 lean directory> -o <staging directory>/SplitTwoActiveCertificateData.olean <rank22 lean directory>/SplitTwoActiveCertificateData.lean
+Exit code 0
+SplitTwoActiveElimination.lean SHA256 02A73938E89F19646DC4BF6BCDD77A7ACA8439DA905FE0A68C5BCCD4BD959F6C
+lean --root=<rank22 lean directory> -o <staging directory>/SplitTwoActiveElimination.olean <rank22 lean directory>/SplitTwoActiveElimination.lean
+Exit code 0
+'Rank22.SplitTwoActiveCertificates.checked_branches' depends on axioms: [propext, Quot.sound]
+'Rank22.SplitTwoActiveCertificates.checked_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitTwoActiveCertificates.no_mixed_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SplitTwoActiveCertificates.no_cover_in_cell' depends on axioms: [propext, Classical.choice, Quot.sound]

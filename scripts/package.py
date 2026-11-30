@@ -29,8 +29,16 @@ def public_files():
     for folder in ("lean", "exponent"):
         names.update(p.relative_to(ROOT).as_posix() for p in (ROOT/folder).rglob("*")
                      if p.is_file() and ".lake" not in p.parts
-                     and (p.name == "lean-toolchain" or p.suffix in {".lean", ".toml", ".txt", ".json", ".py"})
+                     and (p.name == "lean-toolchain" or p.suffix in {".lean", ".toml", ".txt", ".json", ".py", ".md"})
                      and p.name != "lake-manifest.json")
+    manifest = ROOT / "artifacts" / "MANIFEST.sha256"
+    names.add("artifacts/MANIFEST.sha256")
+    for line in manifest.read_text(encoding="utf-8").splitlines():
+        digest, relative = line.split("  ", 1)
+        path = (manifest.parent / relative).resolve()
+        if not path.is_relative_to(manifest.parent) or sha(path.read_bytes()) != digest:
+            raise ValueError(f"Artifact manifest mismatch: {relative}")
+        names.add(path.relative_to(ROOT).as_posix())
     if (ROOT/"LICENSE").is_file():
         names.add("LICENSE")
     return {name: (ROOT/name).read_bytes() for name in sorted(names)}

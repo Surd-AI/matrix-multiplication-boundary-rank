@@ -1,0 +1,11 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib revision pinned in lakefile.toml: c5ea00351c28e24afc9f0f84379aa41082b1188f
+SHA-256 0d2f071d9390497b71d1a8154b3e2ed1f1bdd36e4f66d97764e1adb980e62ae0 SevenCore.lean
+Source compiled in the local Lean 4.30.0 Mathlib work directory.
+lake env lean -o .lake/build/lib/lean/SevenCore.olean SevenCore.lean
+'Rank22.SevenCore.integer_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SevenCore.lift_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SevenCore.rational_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SevenCore.rational22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.SevenCore.rational_at_most22' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0

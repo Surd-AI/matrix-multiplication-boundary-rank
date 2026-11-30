@@ -1,0 +1,17 @@
+{
+  "n": 26,
+  "rank": 8051,
+  "coordinate_difference": true,
+  "denominator": 10564945600,
+  "bound_absolute_partial_sum": 1036135605834956,
+  "bound_absolute_residual": 1036220125399756,
+  "untransformed_contributions": 443990199758,
+  "integer_contributions": 1956502773,
+  "source": "26x26x26_r8051.npz",
+  "sha256": "4ebca583be2528126d2e11fd24173d9763d78b59357c61aa59d113174847a289",
+  "exact_rational_identity": true,
+  "method": "Every rational coefficient after invertible basis change and a common integer scaling",
+  "coefficient_count": 308915776,
+  "elapsed_seconds": 6.344,
+  "checker": "VERIFIED n=26 rank=8051 coefficients=308915776 milliseconds=993"
+}

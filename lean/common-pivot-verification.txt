@@ -1,0 +1,7 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib c5ea00351c28e24afc9f0f84379aa41082b1188f
+CommonPivot.lean SHA256 3820616DD1D8E03DC3743FE32FB2F971DD4D8DE6BC1E19AA4334C7DD6F337011
+lake env lean -o .lake/build/lib/lean/CommonPivot.olean CommonPivot.lean
+Exit 0
+'Rank22.CommonPivot.integral_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.CommonPivot.rational_two_exceptional_ge22' depends on axioms: [propext, Classical.choice, Quot.sound]

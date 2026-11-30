@@ -1,0 +1,7 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Mathlib c5ea00351c28e24afc9f0f84379aa41082b1188f
+SHA-256 7d3e46ba56a292aa264b0cd96f955e5cdd4eee581414d35368c5846df099b733 RayRepair.lean
+lake env lean -o .lake/build/lib/lean/RayRepair.olean RayRepair.lean
+'Rank22.RayRepair.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.RayRepair.multiplicity_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0

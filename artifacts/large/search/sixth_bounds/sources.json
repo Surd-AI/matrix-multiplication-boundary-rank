@@ -1,0 +1,41 @@
+{
+  "v2_url": "https://arxiv.org/src/2610.26563v2",
+  "archive_bytes": 382721,
+  "archive_sha256": "abd4a2af5a796960cda0be213e1b50a2fd0d790bb0636d452f2f689daa68bad1",
+  "members": [
+    [
+      "anc/constructions/ex6.txt",
+      "510f9f125be6d27c45d80cdf575e13724db9166a00c0ef1793c64fe658358f88"
+    ],
+    [
+      "anc/constructions/ex105.txt",
+      "5be07a72963435bf97922ac990451ee434763b7516e3c588f1743e03daeb81ff"
+    ],
+    [
+      "anc/constructions/w3e.txt",
+      "9e69a270a5a13337252fc88ff6565c2d4f55b13467bb2e83749ee47090681da5"
+    ],
+    [
+      "anc/constructions/ex28.txt",
+      "f99a39d40e0504062ad413508ebb8773d58b3015d3f1abf8bc99fdb08738a22f"
+    ],
+    [
+      "anc/constructions/w2e.txt",
+      "7b94d59b194d1bf19fd7f598f3d8abae7434dfb385ecf36e13ea72302c050add"
+    ],
+    [
+      "anc/constructions/ex38.txt",
+      "5b3ba56d4cb7afd0b4d58b4c93076cbe95caa0dd29b72c5927fdcc0c1bf53768"
+    ],
+    [
+      "anc/constructions/w4e.txt",
+      "c282269dfbc65f6d0076df036c2825622f92285052af501a429d92318d24a178"
+    ],
+    [
+      "anc/constructions/ex14.txt",
+      "35e33373f15ff7f24a6777685136bd8444611bff6f40bd13da153a30353b0756"
+    ]
+  ],
+  "tilloy_f2": "https://github.com/AntoineTilloy/explicit-matmul-schemes/tree/906edce8c315a30ca1890fd240280b1b12fe9507/characteristic2",
+  "tilloy_q": "https://github.com/AntoineTilloy/explicit-matmul-schemes/blob/906edce8c315a30ca1890fd240280b1b12fe9507/comparisons/closure.csv"
+}

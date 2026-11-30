@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "n": 433,
+      "p": 1009,
+      "seed": 620261129,
+      "products": 20225865,
+      "core": 19665128,
+      "shell": 560737,
+      "outputs_checked": 187489,
+      "output_sha256": "29d1cc6bd0b62c29a0fe4aeae3e4909ef3c22c227bec9d54f52ebdbbe8744945"
+    },
+    {
+      "n": 433,
+      "p": 10007,
+      "seed": 433620261,
+      "products": 20225865,
+      "core": 19665128,
+      "shell": 560737,
+      "outputs_checked": 187489,
+      "output_sha256": "c82bbd9051828843656b545fce8b9ac03e5fc802b6a70f23703a5917ee23cc15"
+    }
+  ],
+  "seconds": 11.81
+}

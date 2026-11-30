@@ -1,0 +1,7 @@
+Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+SHA256 8983C204F2525D8F7685D304A39CF6258D573B759946F1A129A37A9186A6E6B2
+lean -o ReflectionCross.olean ReflectionCross.lean
+Exit 0
+'Rank22.ReflectionCross.skew_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.ReflectionCross.symmetric_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank22.ReflectionCross.complete_square' depends on axioms: [propext, Classical.choice, Quot.sound]

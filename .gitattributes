@@ -1,2 +1,6 @@
 * text=auto eol=lf
 *.pdf binary
+
+# Preserve coefficient objects and the exact bytes in archived proof receipts.
+artifacts/** -text
+lean/*.lean -text
